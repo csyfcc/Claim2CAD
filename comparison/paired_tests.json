@@ -1,0 +1,34 @@
+{
+ "coverage_holm": [
+  {
+   "method": "KGRAG+rr",
+   "diff_pp": -1.06,
+   "ci95_pp": [
+    -5.72,
+    3.56
+   ],
+   "p_raw": 0.6548,
+   "p_holm": 1.0
+  },
+  {
+   "method": "LightRAG+rr",
+   "diff_pp": -0.06,
+   "ci95_pp": [
+    -4.99,
+    4.94
+   ],
+   "p_raw": 0.9812,
+   "p_holm": 1.0
+  },
+  {
+   "method": "HippoRAG2+rr",
+   "diff_pp": 1.33,
+   "ci95_pp": [
+    -3.8,
+    6.58
+   ],
+   "p_raw": 0.6234,
+   "p_holm": 1.0
+  }
+ ]
+}
