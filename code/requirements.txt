@@ -1,5 +1,0 @@
-matplotlib
-numpy
-Pillow
-cadquery
-vtk
