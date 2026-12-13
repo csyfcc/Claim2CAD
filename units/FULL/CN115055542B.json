@@ -1,0 +1,475 @@
+{
+ "cfg": "FULL",
+ "patent": "CN115055542B",
+ "obj": {
+  "patent_id": "CN 115055542 B",
+  "components": [
+   {
+    "name": "底板",
+    "mark": "1",
+    "role": "frame"
+   },
+   {
+    "name": "驱动电机",
+    "mark": "2",
+    "role": "actuator"
+   },
+   {
+    "name": "压辊组件",
+    "mark": "3",
+    "role": "member"
+   },
+   {
+    "name": "支撑辊组件",
+    "mark": "4",
+    "role": "member"
+   },
+   {
+    "name": "限位架",
+    "mark": "5",
+    "role": "member"
+   },
+   {
+    "name": "减速箱",
+    "mark": "6",
+    "role": "member"
+   },
+   {
+    "name": "驱动齿轮",
+    "mark": "61",
+    "role": "member"
+   },
+   {
+    "name": "支撑辊",
+    "mark": "41",
+    "role": "member"
+   },
+   {
+    "name": "从动齿轮",
+    "mark": "42",
+    "role": "member"
+   },
+   {
+    "name": "中间齿轮",
+    "mark": "43",
+    "role": "member"
+   },
+   {
+    "name": "支撑辊齿轮",
+    "mark": "44",
+    "role": "member"
+   },
+   {
+    "name": "支撑座",
+    "mark": "45",
+    "role": "member"
+   },
+   {
+    "name": "铰接架",
+    "mark": "46",
+    "role": "member"
+   },
+   {
+    "name": "联动齿轮",
+    "mark": "47",
+    "role": "member"
+   },
+   {
+    "name": "压辊",
+    "mark": "31",
+    "role": "member"
+   },
+   {
+    "name": "压辊右调节机构",
+    "mark": "32",
+    "role": "member"
+   },
+   {
+    "name": "压辊左调节机构",
+    "mark": "33",
+    "role": "member"
+   },
+   {
+    "name": "安装架",
+    "mark": "321",
+    "role": "member"
+   },
+   {
+    "name": "滑块",
+    "mark": "322",
+    "role": "member"
+   },
+   {
+    "name": "支座",
+    "mark": "323",
+    "role": "member"
+   },
+   {
+    "name": "升降驱动缸",
+    "mark": "324",
+    "role": "actuator"
+   },
+   {
+    "name": "支架",
+    "mark": "51",
+    "role": "member"
+   },
+   {
+    "name": "调节螺栓",
+    "mark": "52",
+    "role": "member"
+   },
+   {
+    "name": "铰接座",
+    "mark": "11",
+    "role": "member"
+   },
+   {
+    "name": "销杆",
+    "mark": "7",
+    "role": "member"
+   },
+   {
+    "name": "拉杆",
+    "mark": "8",
+    "role": "actuator"
+   }
+  ],
+  "joints": [
+   {
+    "src": "驱动电机",
+    "dst": "减速箱",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "减速箱",
+    "dst": "驱动齿轮",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "驱动齿轮",
+    "dst": "从动齿轮",
+    "type": "G",
+    "axis": {
+     "desc": "与驱动齿轮同轴",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "驱动电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "从动齿轮",
+    "dst": "支撑辊",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "支撑辊齿轮",
+    "dst": "支撑辊",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "支撑座",
+    "dst": "铰接架",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "压辊",
+    "dst": "压辊左调节机构",
+    "type": "P",
+    "axis": {
+     "desc": "与压辊同轴",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "升降驱动缸",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "压辊",
+    "dst": "压辊右调节机构",
+    "type": "P",
+    "axis": {
+     "desc": "与压辊同轴",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "升降驱动缸",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "压辊右调节机构",
+    "dst": "铰接架",
+    "type": "R",
+    "axis": {
+     "desc": "与销杆同轴",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "拉杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "压辊右调节机构",
+    "dst": "安装架",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "滑块",
+    "dst": "安装架",
+    "type": "P",
+    "axis": {
+     "desc": "与压辊同轴",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "升降驱动缸",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "支座",
+    "dst": "安装架",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "升降驱动缸",
+    "dst": "滑块",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "支架",
+    "dst": "调节螺栓",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "铰接座",
+    "dst": "底板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "铰接座",
+    "dst": "拉杆",
+    "type": "R",
+    "axis": {
+     "desc": "与铰接座同轴",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "拉杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "拉杆",
+    "dst": "支座",
+    "type": "R",
+    "axis": {
+     "desc": "与支座同轴",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "拉杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "驱动电机",
+    "path": [
+     "驱动电机",
+     "减速箱",
+     "驱动齿轮",
+     "从动齿轮",
+     "支撑辊"
+    ],
+    "terminal": "支撑辊",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "升降驱动缸",
+    "path": [
+     "升降驱动缸",
+     "滑块",
+     "压辊"
+    ],
+    "terminal": "压辊",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "拉杆",
+    "path": [
+     "拉杆",
+     "支座",
+     "压辊右调节机构",
+     "压辊"
+    ],
+    "terminal": "压辊",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 4889,
+ "ok": true
+}

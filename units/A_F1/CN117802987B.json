@@ -1,0 +1,248 @@
+{
+ "cfg": "A_F1",
+ "patent": "CN117802987B",
+ "obj": {
+  "patent_id": "CN 117802987 B",
+  "components": [],
+  "joints": [
+   {
+    "src": "横梁滑轨2",
+    "dst": "齿条201",
+    "type": "G",
+    "axis": {
+     "desc": "水平方向，与横梁滑轨2同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "驱动齿轮123",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "横梁滑轨2",
+    "dst": "导轨202",
+    "type": "P",
+    "axis": {
+     "desc": "水平方向，与横梁滑轨2同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "导向滑轮122",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "可伸缩支撑柱11",
+    "dst": "固定柱111",
+    "type": "H",
+    "axis": {
+     "desc": "竖直方向，与固定柱111同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "伸缩油缸115",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "L形伸缩柱112",
+    "dst": "固定柱111",
+    "type": "FIX",
+    "axis": {
+     "desc": "竖直方向，与固定柱111同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "夹爪连接杆133",
+    "dst": "L形落地脚131",
+    "type": "R",
+    "axis": {
+     "desc": "水平方向，与L形落地脚131同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "夹持齿轮135",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "夹爪连接杆133",
+    "dst": "抱箍134",
+    "type": "R",
+    "axis": {
+     "desc": "水平方向，与L形落地脚131同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "夹持齿轮135",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "夹爪连接杆133",
+    "dst": "可伸缩支撑柱11",
+    "type": "R",
+    "axis": {
+     "desc": "水平方向，与L形落地脚131同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "夹持油缸136",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "移动轴143",
+    "dst": "螺杆142",
+    "type": "H",
+    "axis": {
+     "desc": "水平方向，与螺杆142同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "传动电机148",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "倒L形连接杆144",
+    "dst": "移动轴143",
+    "type": "FIX",
+    "axis": {
+     "desc": "水平方向，与螺杆142同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "L形板145",
+    "dst": "倒L形连接杆144",
+    "type": "FIX",
+    "axis": {
+     "desc": "水平方向，与螺杆142同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "夹片147",
+    "dst": "倒L形连接杆144",
+    "type": "FIX",
+    "axis": {
+     "desc": "水平方向，与螺杆142同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "驱动电机124",
+    "path": [
+     "驱动齿轮123",
+     "横梁滑轨2"
+    ],
+    "terminal": "横梁滑轨2",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "伸缩油缸115",
+    "path": [
+     "固定柱111",
+     "L形伸缩柱112"
+    ],
+    "terminal": "L形伸缩柱112",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "夹持油缸136",
+    "path": [
+     "可伸缩支撑柱11",
+     "夹爪连接杆133",
+     "抱箍134"
+    ],
+    "terminal": "抱箍134",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "D",
+    "input": "传动电机148",
+    "path": [
+     "螺杆142",
+     "移动轴143",
+     "倒L形连接杆144",
+     "L形板145",
+     "夹片147"
+    ],
+    "terminal": "夹片147",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 2847,
+ "ok": true
+}

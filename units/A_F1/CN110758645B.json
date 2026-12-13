@@ -1,0 +1,695 @@
+{
+ "cfg": "A_F1",
+ "patent": "CN110758645B",
+ "obj": {
+  "patent_id": "CN 110758645 B",
+  "components": [],
+  "joints": [
+   {
+    "src": "支板(2)",
+    "dst": "转轴(3)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "转轴(3)",
+    "dst": "轴承(4)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "轴承(4)",
+    "dst": "支架(5)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "支架(5)",
+    "dst": "滑杆(7)",
+    "type": "P",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "滑杆(7)",
+    "dst": "第二齿条(8)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "滑杆(7)",
+    "dst": "夹板(9)",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "同轴"
+    ]
+   },
+   {
+    "src": "夹板(9)",
+    "dst": "夹板(9)",
+    "type": "F",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "支架(5)",
+    "dst": "第二电机(11)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第二电机(11)",
+    "dst": "第三齿轮(12)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第三齿轮(12)",
+    "dst": "第二齿条(8)",
+    "type": "G",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第二电机(11)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "传动比"
+    ]
+   },
+   {
+    "src": "支架(5)",
+    "dst": "固定板(61)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "固定板(61)",
+    "dst": "第一电机(62)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第一电机(62)",
+    "dst": "转盘(63)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "转盘(63)",
+    "dst": "第一连杆(64)",
+    "type": "R",
+    "axis": {
+     "desc": "与转盘同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一电机(62)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "同轴"
+    ]
+   },
+   {
+    "src": "支架(5)",
+    "dst": "第一滑套(65)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第一滑套(65)",
+    "dst": "第一齿条(66)",
+    "type": "P",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "第一齿条(66)",
+    "dst": "第一连杆(64)",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一电机(62)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "同轴"
+    ]
+   },
+   {
+    "src": "支架(5)",
+    "dst": "第一齿轮(67)",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "同轴"
+    ]
+   },
+   {
+    "src": "第一齿轮(67)",
+    "dst": "第二齿轮(68)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第二齿轮(68)",
+    "dst": "第一齿条(66)",
+    "type": "G",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一电机(62)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "传动比"
+    ]
+   },
+   {
+    "src": "夹板(9)",
+    "dst": "弧形齿条(69)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "弧形齿条(69)",
+    "dst": "第一齿轮(67)",
+    "type": "G",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一电机(62)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "传动比"
+    ]
+   },
+   {
+    "src": "转盘(63)",
+    "dst": "第二连杆(13)",
+    "type": "R",
+    "axis": {
+     "desc": "与转盘同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一电机(62)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "同轴"
+    ]
+   },
+   {
+    "src": "第二连杆(13)",
+    "dst": "导杆(14)",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一电机(62)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "同轴"
+    ]
+   },
+   {
+    "src": "支架(5)",
+    "dst": "固定杆(15)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "导杆(14)",
+    "dst": "固定杆(15)",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一电机(62)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "固定杆(15)",
+    "dst": "第二滑套(16)",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一电机(62)",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "第二滑套(16)",
+    "dst": "导杆(14)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "固定杆(15)",
+    "dst": "支撑块(17)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "支撑块(17)",
+    "dst": "摆动杆(18)",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "同轴"
+    ]
+   },
+   {
+    "src": "摆动杆(18)",
+    "dst": "支撑块(17)",
+    "type": "F",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "支架(5)",
+    "dst": "螺纹孔(20)",
+    "type": "H",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "螺杆(21)",
+    "dst": "卡槽(22)",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "第二电机(11)",
+    "path": [
+     "第三齿轮(12)",
+     "第二齿条(8)",
+     "滑杆(7)",
+     "夹板(9)"
+    ],
+    "terminal": "夹板(9)",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "第一电机(62)",
+    "path": [
+     "转盘(63)",
+     "第一连杆(64)",
+     "第一齿条(66)",
+     "第二齿轮(68)",
+     "第一齿轮(67)",
+     "弧形齿条(69)",
+     "夹板(9)"
+    ],
+    "terminal": "夹板(9)",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "第一电机(62)",
+    "path": [
+     "转盘(63)",
+     "第二连杆(13)",
+     "导杆(14)",
+     "第二滑套(16)"
+    ],
+    "terminal": "第二滑套(16)",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 7016,
+ "ok": true
+}

@@ -1,0 +1,389 @@
+{
+ "cfg": "FULL",
+ "patent": "CN116767425B",
+ "obj": {
+  "patent_id": "CN 116767425 B",
+  "components": [
+   {
+    "name": "装配转架（1）",
+    "mark": "1",
+    "role": "frame"
+   },
+   {
+    "name": "从动轴（101）",
+    "mark": "101",
+    "role": "member"
+   },
+   {
+    "name": "从动齿轮（102）",
+    "mark": "102",
+    "role": "member"
+   },
+   {
+    "name": "旋转滑套（103）",
+    "mark": "103",
+    "role": "member"
+   },
+   {
+    "name": "从动齿圈（104）",
+    "mark": "104",
+    "role": "member"
+   },
+   {
+    "name": "滑筒通道（2）",
+    "mark": "2",
+    "role": "member"
+   },
+   {
+    "name": "U形槽（201）",
+    "mark": "201",
+    "role": "member"
+   },
+   {
+    "name": "气伸缩杆（202）",
+    "mark": "202",
+    "role": "member"
+   },
+   {
+    "name": "波纹连接管（203）",
+    "mark": "203",
+    "role": "member"
+   },
+   {
+    "name": "锥型斗（204）",
+    "mark": "204",
+    "role": "member"
+   },
+   {
+    "name": "横杆（205）",
+    "mark": "205",
+    "role": "member"
+   },
+   {
+    "name": "导向底座（3）",
+    "mark": "3",
+    "role": "frame"
+   },
+   {
+    "name": "丝杠（301）",
+    "mark": "301",
+    "role": "member"
+   },
+   {
+    "name": "传动电机（302）",
+    "mark": "302",
+    "role": "actuator"
+   },
+   {
+    "name": "对接气筒（4）",
+    "mark": "4",
+    "role": "member"
+   },
+   {
+    "name": "固定座（401）",
+    "mark": "401",
+    "role": "member"
+   },
+   {
+    "name": "弹簧杆（402）",
+    "mark": "402",
+    "role": "member"
+   },
+   {
+    "name": "连接片（403）",
+    "mark": "403",
+    "role": "member"
+   },
+   {
+    "name": "导向横柱（404）",
+    "mark": "404",
+    "role": "member"
+   },
+   {
+    "name": "阀片（405）",
+    "mark": "405",
+    "role": "member"
+   },
+   {
+    "name": "进气通道（406）",
+    "mark": "406",
+    "role": "member"
+   },
+   {
+    "name": "单向阀（5）",
+    "mark": "5",
+    "role": "member"
+   },
+   {
+    "name": "真空计（6）",
+    "mark": "6",
+    "role": "member"
+   },
+   {
+    "name": "抽气泵（7）",
+    "mark": "7",
+    "role": "actuator"
+   },
+   {
+    "name": "连接架（8）",
+    "mark": "8",
+    "role": "frame"
+   },
+   {
+    "name": "电机座（9）",
+    "mark": "9",
+    "role": "frame"
+   },
+   {
+    "name": "联动轴（10）",
+    "mark": "10",
+    "role": "member"
+   },
+   {
+    "name": "换向电机（11）",
+    "mark": "11",
+    "role": "actuator"
+   }
+  ],
+  "joints": [
+   {
+    "src": "装配转架（1）",
+    "dst": "从动轴（101）",
+    "type": "R",
+    "axis": {
+     "desc": "装配转架（1）的中间",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "换向电机（11）",
+    "event": {
+     "desc": "换向电机（11）启动时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "从动轴（101）",
+    "dst": "从动齿轮（102）",
+    "type": "FIX",
+    "axis": {
+     "desc": "从动轴（101）的后端",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "从动轴（101）旋转时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "旋转滑套（103）",
+    "dst": "从动齿圈（104）",
+    "type": "FIX",
+    "axis": {
+     "desc": "旋转滑套（103）的后端外部",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "旋转滑套（103）旋转时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "从动齿轮（102）",
+    "dst": "从动齿圈（104）",
+    "type": "G",
+    "axis": {
+     "desc": "从动轴（101）的后端",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "从动轴（101）",
+    "event": {
+     "desc": "从动轴（101）旋转时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "装配转架（1）",
+    "dst": "旋转滑套（103）",
+    "type": "R",
+    "axis": {
+     "desc": "装配转架（1）的中间",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "从动轴（101）",
+    "event": {
+     "desc": "从动轴（101）旋转时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "旋转滑套（103）",
+    "dst": "滑筒通道（2）",
+    "type": "P",
+    "axis": {
+     "desc": "旋转滑套（103）的内壁",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "滑筒通道（2）滑动时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "滑筒通道（2）",
+    "dst": "气伸缩杆（202）",
+    "type": "R",
+    "axis": {
+     "desc": "滑筒通道（2）的前端外部",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "气伸缩杆（202）铰接时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "气伸缩杆（202）",
+    "dst": "锥型斗（204）",
+    "type": "R",
+    "axis": {
+     "desc": "锥型斗（204）的后侧",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "气伸缩杆（202）铰接时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "导向底座（3）",
+    "dst": "丝杠（301）",
+    "type": "R",
+    "axis": {
+     "desc": "导向底座（3）的顶部",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "传动电机（302）",
+    "event": {
+     "desc": "传动电机（302）启动时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "丝杠（301）",
+    "dst": "导向横柱（404）",
+    "type": "H",
+    "axis": {
+     "desc": "丝杠（301）的轴线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "丝杠（301）",
+    "event": {
+     "desc": "丝杠（301）旋转时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "电机座（9）",
+    "dst": "联动轴（10）",
+    "type": "R",
+    "axis": {
+     "desc": "电机座（9）的中间",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "换向电机（11）",
+    "event": {
+     "desc": "换向电机（11）启动时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "换向电机（11）",
+    "dst": "联动轴（10）",
+    "type": "G",
+    "axis": {
+     "desc": "换向电机（11）的轴线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "换向电机（11）",
+    "event": {
+     "desc": "换向电机（11）启动时",
+     "given": true
+    },
+    "missing": []
+   },
+   {
+    "src": "联动轴（10）",
+    "dst": "从动轴（101）",
+    "type": "G",
+    "axis": {
+     "desc": "联动轴（10）的轴线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "联动轴（10）",
+    "event": {
+     "desc": "联动轴（10）旋转时",
+     "given": true
+    },
+    "missing": []
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "传动电机（302）",
+    "path": [
+     "丝杠（301）",
+     "导向横柱（404）",
+     "连接片（403）",
+     "对接气筒（4）"
+    ],
+    "terminal": "对接气筒（4）",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "换向电机（11）",
+    "path": [
+     "联动轴（10）",
+     "从动轴（101）",
+     "从动齿轮（102）",
+     "从动齿圈（104）",
+     "旋转滑套（103）",
+     "滑筒通道（2）"
+    ],
+    "terminal": "滑筒通道（2）",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 4603,
+ "ok": true
+}

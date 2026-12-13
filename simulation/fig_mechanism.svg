@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" font-family="serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="580.0" y="26" text-anchor="middle" font-size="17">Fig. A  CN110758645B mooring mechanism, four configurations (schematic, teeth not to shape)</text>
+<line x1="104.2" y1="200.0" x2="184.8" y2="200.0" stroke="#bbb" stroke-dasharray="3,3"/>
+<circle cx="160.00" cy="200.00" r="37.20" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline points="187.90,200.00 15.66,395.30" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="187.90" cy="200.00" r="2.60" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>
+<circle cx="15.66" cy="395.30" r="2.60" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>
+<polyline points="-18.44,392.82 49.76,392.82 49.76,397.78 -18.44,397.78" fill="#eef2f5" stroke="#2c3e50" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="-18.44" cy="395.30" r="12.40" fill="#f7f9fa" stroke="#2c3e50" stroke-width="1.4"/>
+<polyline points="-22.29,449.73 -19.92,449.96 -17.53,449.98 -15.15,449.80 -12.80,449.41 -10.49,448.82 -8.24,448.03 -6.06,447.04 -3.99,445.87 -2.02,444.52 -0.17,443.01 1.53,441.34 3.08,439.53 4.47,437.59 5.69,435.53 6.72,433.38 7.56,431.15 8.20,428.85 8.64,426.50 8.87,424.13 8.90,421.74 8.71,419.36 8.32,417.01 7.73,414.70 6.94,412.45" fill="none" stroke="#8e44ad" stroke-width="2.0" stroke-linejoin="round"/>
+<polyline points="-18.44,422.65 -75.82,495.83" fill="none" stroke="#8e44ad" stroke-width="3.0" stroke-linejoin="round"/>
+<circle cx="-18.44" cy="422.65" r="2.40" fill="#fff" stroke="#8e44ad" stroke-width="1.2"/>
+<polyline points="187.90,200.00 -57.00,288.50" fill="none" stroke="#16a085" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="-57.00,288.50 -57.00,325.70" fill="none" stroke="#16a085" stroke-width="3.0" stroke-linejoin="round"/>
+<rect x="-60.1" y="322.6" width="6.2" height="13.6" fill="#d5f5ee" stroke="#16a085"/>
+<text x="160.0" y="273.2" font-size="12" text-anchor="middle" fill="#333">θ=0°  φ=38°</text>
+<text x="160.0" y="116.3" font-size="12" text-anchor="middle" fill="#555">crank 0 deg</text>
+<line x1="664.2" y1="200.0" x2="744.8" y2="200.0" stroke="#bbb" stroke-dasharray="3,3"/>
+<circle cx="720.00" cy="200.00" r="37.20" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline points="720.00,172.10 585.87,395.30" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="720.00" cy="172.10" r="2.60" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>
+<circle cx="585.87" cy="395.30" r="2.60" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>
+<polyline points="551.77,392.82 619.97,392.82 619.97,397.78 551.77,397.78" fill="#eef2f5" stroke="#2c3e50" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="551.77" cy="395.30" r="12.40" fill="#f7f9fa" stroke="#2c3e50" stroke-width="1.4"/>
+<polyline points="558.06,449.27 560.36,448.62 562.59,447.77 564.74,446.73 566.79,445.51 568.72,444.11 570.53,442.56 572.19,440.85 573.70,439.00 575.04,437.02 576.21,434.94 577.18,432.77 577.97,430.51 578.55,428.20 578.94,425.84 579.11,423.46 579.08,421.08 578.84,418.70 578.39,416.36 577.74,414.07 576.89,411.83 575.86,409.69 574.63,407.64 573.24,405.70 571.68,403.90" fill="none" stroke="#8e44ad" stroke-width="2.0" stroke-linejoin="round"/>
+<polyline points="551.77,422.65 525.04,511.72" fill="none" stroke="#8e44ad" stroke-width="3.0" stroke-linejoin="round"/>
+<circle cx="551.77" cy="422.65" r="2.40" fill="#fff" stroke="#8e44ad" stroke-width="1.2"/>
+<polyline points="720.00,172.10 503.00,316.04" fill="none" stroke="#16a085" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="503.00,316.04 503.00,353.24" fill="none" stroke="#16a085" stroke-width="3.0" stroke-linejoin="round"/>
+<rect x="499.9" y="350.1" width="6.2" height="13.6" fill="#d5f5ee" stroke="#16a085"/>
+<text x="720.0" y="273.2" font-size="12" text-anchor="middle" fill="#333">θ=90°  φ=17°</text>
+<text x="720.0" y="116.3" font-size="12" text-anchor="middle" fill="#555">crank 90 deg</text>
+<line x1="104.2" y1="540.0" x2="184.8" y2="540.0" stroke="#bbb" stroke-dasharray="3,3"/>
+<circle cx="160.00" cy="540.00" r="37.20" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline points="132.10,540.00 -40.14,735.30" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="132.10" cy="540.00" r="2.60" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>
+<circle cx="-40.14" cy="735.30" r="2.60" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>
+<polyline points="-74.24,732.82 -6.04,732.82 -6.04,737.78 -74.24,737.78" fill="#eef2f5" stroke="#2c3e50" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="-74.24" cy="735.30" r="12.40" fill="#f7f9fa" stroke="#2c3e50" stroke-width="1.4"/>
+<polyline points="-96.64,746.96 -97.92,748.98 -99.03,751.09 -99.94,753.30 -100.66,755.57 -101.17,757.90 -101.48,760.27 -101.59,762.65 -101.48,765.03 -101.17,767.40 -100.66,769.73 -99.94,772.00 -99.03,774.21 -97.92,776.32 -96.64,778.34 -95.19,780.23 -93.58,781.99 -91.82,783.60 -89.93,785.05 -87.91,786.33 -85.80,787.44 -83.59,788.35 -81.32,789.07 -78.99,789.58 -76.62,789.89" fill="none" stroke="#8e44ad" stroke-width="2.0" stroke-linejoin="round"/>
+<polyline points="-74.24,762.65 -113.54,678.36" fill="none" stroke="#8e44ad" stroke-width="3.0" stroke-linejoin="round"/>
+<circle cx="-74.24" cy="762.65" r="2.40" fill="#fff" stroke="#8e44ad" stroke-width="1.2"/>
+<polyline points="132.10,540.00 -57.00,719.02" fill="none" stroke="#16a085" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="-57.00,719.02 -57.00,756.22" fill="none" stroke="#16a085" stroke-width="3.0" stroke-linejoin="round"/>
+<rect x="-60.1" y="753.1" width="6.2" height="13.6" fill="#d5f5ee" stroke="#16a085"/>
+<text x="160.0" y="613.2" font-size="12" text-anchor="middle" fill="#333">θ=180°  φ=155°</text>
+<text x="160.0" y="456.3" font-size="12" text-anchor="middle" fill="#555">crank 180 deg</text>
+<line x1="664.2" y1="540.0" x2="744.8" y2="540.0" stroke="#bbb" stroke-dasharray="3,3"/>
+<circle cx="720.00" cy="540.00" r="37.20" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline points="720.00,567.90 520.54,735.30" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="720.00" cy="567.90" r="2.60" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>
+<circle cx="520.54" cy="735.30" r="2.60" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>
+<polyline points="486.44,732.82 554.64,732.82 554.64,737.78 486.44,737.78" fill="#eef2f5" stroke="#2c3e50" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="486.44" cy="735.30" r="12.40" fill="#f7f9fa" stroke="#2c3e50" stroke-width="1.4"/>
+<polyline points="463.65,747.52 462.42,749.56 461.37,751.71 460.51,753.93 459.85,756.23 459.39,758.57 459.14,760.94 459.10,763.33 459.26,765.71 459.63,768.06 460.20,770.38 460.98,772.64 461.94,774.82 463.10,776.91 464.43,778.89 465.93,780.74 467.58,782.46 469.38,784.03 471.31,785.43 473.35,786.67 475.50,787.71 477.72,788.57 480.01,789.23 482.36,789.69 484.73,789.95" fill="none" stroke="#8e44ad" stroke-width="2.0" stroke-linejoin="round"/>
+<polyline points="486.44,762.65 445.06,679.36" fill="none" stroke="#8e44ad" stroke-width="3.0" stroke-linejoin="round"/>
+<circle cx="486.44" cy="762.65" r="2.40" fill="#fff" stroke="#8e44ad" stroke-width="1.2"/>
+<polyline points="720.00,567.90 503.00,711.84" fill="none" stroke="#16a085" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="503.00,711.84 503.00,749.04" fill="none" stroke="#16a085" stroke-width="3.0" stroke-linejoin="round"/>
+<rect x="499.9" y="745.9" width="6.2" height="13.6" fill="#d5f5ee" stroke="#16a085"/>
+<text x="720.0" y="613.2" font-size="12" text-anchor="middle" fill="#333">θ=270°  φ=154°</text>
+<text x="720.0" y="456.3" font-size="12" text-anchor="middle" fill="#555">crank 270 deg</text>
+<text x="580.0" y="688.0" font-size="12" text-anchor="middle" fill="#666">red first link   blue rack and compound gear   purple arc rack and jaw   green second link and guide rod</text>
+</svg>

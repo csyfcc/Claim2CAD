@@ -1,0 +1,411 @@
+{
+ "cfg": "A_F2",
+ "patent": "CN117802987B",
+ "obj": {
+  "patent_id": "CN 117802987 B",
+  "components": [
+   {
+    "name": "横梁滑轨2",
+    "mark": "2",
+    "role": "frame"
+   },
+   {
+    "name": "可伸缩支撑柱11",
+    "mark": "11",
+    "role": "member"
+   },
+   {
+    "name": "U形座121",
+    "mark": "121",
+    "role": "member"
+   },
+   {
+    "name": "驱动齿轮123",
+    "mark": "123",
+    "role": "member"
+   },
+   {
+    "name": "导向滑轮122",
+    "mark": "122",
+    "role": "member"
+   },
+   {
+    "name": "驱动电机124",
+    "mark": "124",
+    "role": "actuator"
+   },
+   {
+    "name": "固定柱111",
+    "mark": "111",
+    "role": "member"
+   },
+   {
+    "name": "L形伸缩柱112",
+    "mark": "112",
+    "role": "member"
+   },
+   {
+    "name": "防脱限位板113",
+    "mark": "113",
+    "role": "member"
+   },
+   {
+    "name": "延伸板114",
+    "mark": "114",
+    "role": "member"
+   },
+   {
+    "name": "伸缩油缸115",
+    "mark": "115",
+    "role": "actuator"
+   },
+   {
+    "name": "电动插销116",
+    "mark": "116",
+    "role": "member"
+   },
+   {
+    "name": "销孔117",
+    "mark": "117",
+    "role": "member"
+   },
+   {
+    "name": "L形落地脚131",
+    "mark": "131",
+    "role": "member"
+   },
+   {
+    "name": "夹爪连接杆133",
+    "mark": "133",
+    "role": "member"
+   },
+   {
+    "name": "抱箍134",
+    "mark": "134",
+    "role": "member"
+   },
+   {
+    "name": "夹持齿轮135",
+    "mark": "135",
+    "role": "member"
+   },
+   {
+    "name": "夹持油缸136",
+    "mark": "136",
+    "role": "actuator"
+   },
+   {
+    "name": "止锁底座141",
+    "mark": "141",
+    "role": "member"
+   },
+   {
+    "name": "螺杆142",
+    "mark": "142",
+    "role": "member"
+   },
+   {
+    "name": "移动轴143",
+    "mark": "143",
+    "role": "member"
+   },
+   {
+    "name": "倒L形连接杆144",
+    "mark": "144",
+    "role": "member"
+   },
+   {
+    "name": "L形板145",
+    "mark": "145",
+    "role": "member"
+   },
+   {
+    "name": "契合齿146",
+    "mark": "146",
+    "role": "member"
+   },
+   {
+    "name": "夹片147",
+    "mark": "147",
+    "role": "member"
+   },
+   {
+    "name": "传动电机148",
+    "mark": "148",
+    "role": "actuator"
+   }
+  ],
+  "joints": [
+   {
+    "src": "横梁滑轨2",
+    "dst": "U形座121",
+    "axis": {
+     "desc": "水平轴线，支承在横梁滑轨2上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "U形座121",
+    "dst": "驱动齿轮123",
+    "axis": {
+     "desc": "水平轴线，支承在U形座121上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "驱动电机124",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "U形座121",
+    "dst": "导向滑轮122",
+    "axis": {
+     "desc": "水平轴线，支承在U形座121上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "固定柱111",
+    "dst": "L形伸缩柱112",
+    "axis": {
+     "desc": "竖直轴线，支承在固定柱111上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "伸缩油缸115",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "L形伸缩柱112",
+    "dst": "电动插销116",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "L形落地脚131",
+    "dst": "夹爪连接杆133",
+    "axis": {
+     "desc": "水平轴线，支承在L形落地脚131上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "夹持油缸136",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "夹爪连接杆133",
+    "dst": "抱箍134",
+    "axis": {
+     "desc": "水平轴线，支承在夹爪连接杆133上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "夹爪连接杆133",
+    "dst": "夹持齿轮135",
+    "axis": {
+     "desc": "水平轴线，支承在夹爪连接杆133上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "止锁底座141",
+    "dst": "螺杆142",
+    "axis": {
+     "desc": "水平轴线，支承在止锁底座141上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "传动电机148",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "螺杆142",
+    "dst": "移动轴143",
+    "axis": {
+     "desc": "水平轴线，支承在螺杆142上",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "移动轴143",
+    "dst": "倒L形连接杆144",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "倒L形连接杆144",
+    "dst": "L形板145",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "倒L形连接杆144",
+    "dst": "夹片147",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "驱动电机124",
+    "path": [
+     "驱动齿轮123",
+     "U形座121",
+     "横梁滑轨2"
+    ],
+    "terminal": "横梁滑轨2",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "伸缩油缸115",
+    "path": [
+     "固定柱111",
+     "L形伸缩柱112"
+    ],
+    "terminal": "L形伸缩柱112",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "夹持油缸136",
+    "path": [
+     "L形落地脚131",
+     "夹爪连接杆133",
+     "抱箍134"
+    ],
+    "terminal": "抱箍134",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "D",
+    "input": "传动电机148",
+    "path": [
+     "止锁底座141",
+     "螺杆142",
+     "移动轴143",
+     "倒L形连接杆144",
+     "L形板145"
+    ],
+    "terminal": "L形板145",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 4464,
+ "ok": true
+}

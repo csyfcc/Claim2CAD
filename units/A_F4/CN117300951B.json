@@ -1,0 +1,992 @@
+{
+ "cfg": "A_F4",
+ "patent": "CN117300951B",
+ "obj": {
+  "patent_id": "CN 117300951 B",
+  "components": [
+   {
+    "name": "底座",
+    "mark": "1",
+    "role": "frame"
+   },
+   {
+    "name": "法兰固定座",
+    "mark": "2",
+    "role": "member"
+   },
+   {
+    "name": "固定座调节组件",
+    "mark": "3",
+    "role": "member"
+   },
+   {
+    "name": "第一支架",
+    "mark": "31",
+    "role": "member"
+   },
+   {
+    "name": "第二支架",
+    "mark": "32",
+    "role": "member"
+   },
+   {
+    "name": "基轴",
+    "mark": "33",
+    "role": "member"
+   },
+   {
+    "name": "活动座",
+    "mark": "34",
+    "role": "member"
+   },
+   {
+    "name": "基块",
+    "mark": "35",
+    "role": "member"
+   },
+   {
+    "name": "传动螺杆",
+    "mark": "36",
+    "role": "member"
+   },
+   {
+    "name": "光杆",
+    "mark": "37",
+    "role": "member"
+   },
+   {
+    "name": "蜗轮",
+    "mark": "38",
+    "role": "member"
+   },
+   {
+    "name": "固定托架",
+    "mark": "4",
+    "role": "member"
+   },
+   {
+    "name": "活动托架",
+    "mark": "5",
+    "role": "member"
+   },
+   {
+    "name": "托架调节组件",
+    "mark": "6",
+    "role": "member"
+   },
+   {
+    "name": "滑座",
+    "mark": "61",
+    "role": "member"
+   },
+   {
+    "name": "第二双向螺杆",
+    "mark": "62",
+    "role": "member"
+   },
+   {
+    "name": "第二电机",
+    "mark": "63",
+    "role": "actuator"
+   },
+   {
+    "name": "活动杆",
+    "mark": "64",
+    "role": "member"
+   },
+   {
+    "name": "支杆",
+    "mark": "65",
+    "role": "member"
+   },
+   {
+    "name": "直径测定组件",
+    "mark": "7",
+    "role": "member"
+   },
+   {
+    "name": "第一双向螺杆",
+    "mark": "71",
+    "role": "member"
+   },
+   {
+    "name": "第一电机",
+    "mark": "72",
+    "role": "actuator"
+   },
+   {
+    "name": "螺母座",
+    "mark": "73",
+    "role": "member"
+   },
+   {
+    "name": "夹板",
+    "mark": "74",
+    "role": "member"
+   },
+   {
+    "name": "蜗杆",
+    "mark": "75",
+    "role": "member"
+   },
+   {
+    "name": "倾斜度测定组件",
+    "mark": "8",
+    "role": "member"
+   },
+   {
+    "name": "压力传感器",
+    "mark": "81",
+    "role": "member"
+   },
+   {
+    "name": "弹簧",
+    "mark": "82",
+    "role": "member"
+   },
+   {
+    "name": "标杆",
+    "mark": "83",
+    "role": "member"
+   },
+   {
+    "name": "滑轨",
+    "mark": "10",
+    "role": "member"
+   },
+   {
+    "name": "紧固螺栓",
+    "mark": "11",
+    "role": "member"
+   },
+   {
+    "name": "定位卡轨",
+    "mark": "12",
+    "role": "member"
+   },
+   {
+    "name": "挡板",
+    "mark": "13",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "底座",
+    "dst": "法兰固定座",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "底座",
+    "dst": "固定座调节组件",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "固定座调节组件",
+    "dst": "法兰固定座",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "固定座调节组件",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第一支架",
+    "dst": "第二支架",
+    "type": "R",
+    "axis": {
+     "desc": "与基轴同轴",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第一支架",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "第一支架",
+    "dst": "底座",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第一支架",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "第一支架",
+    "dst": "法兰固定座",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第一支架",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第二支架",
+    "dst": "法兰固定座",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第二支架",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "第二支架",
+    "dst": "活动座",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第二支架",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "基块",
+    "dst": "底座",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "传动螺杆",
+    "dst": "活动座",
+    "type": "H",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "传动螺杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "传动螺杆",
+    "dst": "固定托架",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "传动螺杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "传动螺杆",
+    "dst": "基块",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "传动螺杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "传动螺杆",
+    "dst": "蜗轮",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "蜗轮",
+    "dst": "蜗杆",
+    "type": "G",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "蜗轮",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "光杆",
+    "dst": "活动座",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "光杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "光杆",
+    "dst": "基块",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "光杆",
+    "dst": "固定托架",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "固定托架",
+    "dst": "底座",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "活动托架",
+    "dst": "托架调节组件",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "活动托架",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "滑座",
+    "dst": "托架调节组件",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第二双向螺杆",
+    "dst": "滑座",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第二双向螺杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第二双向螺杆",
+    "dst": "第二电机",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "活动杆",
+    "dst": "第二双向螺杆",
+    "type": "H",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "活动杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "活动杆",
+    "dst": "滑座",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "活动杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "支杆",
+    "dst": "活动杆",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "支杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "支杆",
+    "dst": "活动托架",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "支杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "相位"
+    ]
+   },
+   {
+    "src": "直径测定组件",
+    "dst": "固定托架",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第一双向螺杆",
+    "dst": "第一电机",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第一双向螺杆",
+    "dst": "槽腔",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第一双向螺杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第一双向螺杆",
+    "dst": "蜗杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "螺母座",
+    "dst": "第一双向螺杆",
+    "type": "H",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "螺母座",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "螺母座",
+    "dst": "槽腔",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "螺母座",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "夹板",
+    "dst": "螺母座",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "倾斜度测定组件",
+    "dst": "固定托架",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "压力传感器",
+    "dst": "槽孔",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "弹簧",
+    "dst": "压力传感器",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "弹簧",
+    "dst": "标杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "标杆",
+    "dst": "槽孔",
+    "type": "P",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "标杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "滑座",
+    "dst": "滑轨",
+    "type": "P",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "滑座",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "紧固螺栓",
+    "dst": "滑座",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "紧固螺栓",
+    "dst": "滑轨",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "定位卡轨",
+    "dst": "活动托架",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "挡板",
+    "dst": "定位卡轨",
+    "type": "P",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "挡板",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "第一电机",
+    "path": [
+     "第一双向螺杆",
+     "螺母座",
+     "夹板"
+    ],
+    "terminal": "夹板",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "第一电机",
+    "path": [
+     "第一双向螺杆",
+     "蜗杆",
+     "蜗轮",
+     "传动螺杆",
+     "活动座",
+     "第二支架",
+     "法兰固定座"
+    ],
+    "terminal": "法兰固定座",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "第二电机",
+    "path": [
+     "第二双向螺杆",
+     "活动杆",
+     "支杆",
+     "活动托架"
+    ],
+    "terminal": "活动托架",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 10913,
+ "ok": true
+}

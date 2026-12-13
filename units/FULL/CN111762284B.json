@@ -1,0 +1,709 @@
+{
+ "cfg": "FULL",
+ "patent": "CN111762284B",
+ "obj": {
+  "patent_id": "CN 111762284 B",
+  "components": [
+   {
+    "name": "龙门起重机1",
+    "mark": "1",
+    "role": "frame"
+   },
+   {
+    "name": "控制箱11",
+    "mark": "11",
+    "role": "actuator"
+   },
+   {
+    "name": "遥控器12",
+    "mark": "12",
+    "role": "actuator"
+   },
+   {
+    "name": "安装座13",
+    "mark": "13",
+    "role": "member"
+   },
+   {
+    "name": "滑轮14",
+    "mark": "14",
+    "role": "member"
+   },
+   {
+    "name": "滑轨141",
+    "mark": "141",
+    "role": "frame"
+   },
+   {
+    "name": "第一抱闸电机15",
+    "mark": "15",
+    "role": "actuator"
+   },
+   {
+    "name": "安装槽2",
+    "mark": "2",
+    "role": "frame"
+   },
+   {
+    "name": "转杆21",
+    "mark": "21",
+    "role": "member"
+   },
+   {
+    "name": "第二抱闸电机211",
+    "mark": "211",
+    "role": "actuator"
+   },
+   {
+    "name": "第一螺纹22",
+    "mark": "22",
+    "role": "member"
+   },
+   {
+    "name": "第二螺纹23",
+    "mark": "23",
+    "role": "member"
+   },
+   {
+    "name": "滑板24",
+    "mark": "24",
+    "role": "member"
+   },
+   {
+    "name": "限位杆25",
+    "mark": "25",
+    "role": "frame"
+   },
+   {
+    "name": "支杆26",
+    "mark": "26",
+    "role": "member"
+   },
+   {
+    "name": "非磁性金属板27",
+    "mark": "27",
+    "role": "member"
+   },
+   {
+    "name": "坦克链28",
+    "mark": "28",
+    "role": "member"
+   },
+   {
+    "name": "第一伸缩杆3",
+    "mark": "3",
+    "role": "member"
+   },
+   {
+    "name": "第一弹簧31",
+    "mark": "31",
+    "role": "member"
+   },
+   {
+    "name": "电磁铁板311",
+    "mark": "311",
+    "role": "member"
+   },
+   {
+    "name": "导电片32",
+    "mark": "32",
+    "role": "member"
+   },
+   {
+    "name": "第二伸缩杆321",
+    "mark": "321",
+    "role": "member"
+   },
+   {
+    "name": "第二弹簧322",
+    "mark": "322",
+    "role": "member"
+   },
+   {
+    "name": "导电块33",
+    "mark": "33",
+    "role": "member"
+   },
+   {
+    "name": "通槽34",
+    "mark": "34",
+    "role": "frame"
+   },
+   {
+    "name": "金属板35",
+    "mark": "35",
+    "role": "frame"
+   },
+   {
+    "name": "滑槽4",
+    "mark": "4",
+    "role": "frame"
+   },
+   {
+    "name": "滑杆41",
+    "mark": "41",
+    "role": "frame"
+   },
+   {
+    "name": "滑动座42",
+    "mark": "42",
+    "role": "member"
+   },
+   {
+    "name": "盖板43",
+    "mark": "43",
+    "role": "frame"
+   },
+   {
+    "name": "三角支撑板44",
+    "mark": "44",
+    "role": "frame"
+   },
+   {
+    "name": "螺钉45",
+    "mark": "45",
+    "role": "frame"
+   },
+   {
+    "name": "稳定轮46",
+    "mark": "46",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "龙门起重机1",
+    "dst": "安装座13",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "安装座13",
+    "dst": "滑轮14",
+    "type": "R",
+    "axis": {
+     "desc": "水平方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一抱闸电机15",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "安装座13",
+    "dst": "滑轨141",
+    "type": "P",
+    "axis": {
+     "desc": "水平方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一抱闸电机15",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "安装槽2",
+    "dst": "转杆21",
+    "type": "R",
+    "axis": {
+     "desc": "竖直方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第二抱闸电机211",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "转杆21",
+    "dst": "第一螺纹22",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "转杆21",
+    "dst": "第二螺纹23",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "第一螺纹22",
+    "dst": "滑板24",
+    "type": "H",
+    "axis": {
+     "desc": "竖直方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "转杆21",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第二螺纹23",
+    "dst": "滑板24",
+    "type": "H",
+    "axis": {
+     "desc": "竖直方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "转杆21",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "滑板24",
+    "dst": "限位杆25",
+    "type": "P",
+    "axis": {
+     "desc": "竖直方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "滑板24",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "滑板24",
+    "dst": "支杆26",
+    "type": "R",
+    "axis": {
+     "desc": "竖直方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "滑板24",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "支杆26",
+    "dst": "非磁性金属板27",
+    "type": "R",
+    "axis": {
+     "desc": "竖直方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "滑板24",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "非磁性金属板27",
+    "dst": "坦克链28",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "非磁性金属板27",
+    "dst": "第一伸缩杆3",
+    "type": "P",
+    "axis": {
+     "desc": "水平方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "非磁性金属板27",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第一伸缩杆3",
+    "dst": "第一弹簧31",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "第一伸缩杆3",
+    "dst": "电磁铁板311",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "非磁性金属板27",
+    "dst": "导电片32",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "非磁性金属板27",
+    "dst": "第二伸缩杆321",
+    "type": "P",
+    "axis": {
+     "desc": "水平方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "非磁性金属板27",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第二伸缩杆321",
+    "dst": "第二弹簧322",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "第二伸缩杆321",
+    "dst": "导电块33",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "安装座13",
+    "dst": "通槽34",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "滑轨141",
+    "dst": "金属板35",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "安装槽2",
+    "dst": "滑槽4",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "滑槽4",
+    "dst": "滑杆41",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "非磁性金属板27",
+    "dst": "滑动座42",
+    "type": "P",
+    "axis": {
+     "desc": "水平方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "非磁性金属板27",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "安装座13",
+    "dst": "盖板43",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "金属板35",
+    "dst": "三角支撑板44",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "滑轨141",
+    "dst": "螺钉45",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "安装座13",
+    "dst": "稳定轮46",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "第一抱闸电机15",
+    "path": [
+     "滑轮14",
+     "安装座13"
+    ],
+    "terminal": "安装座13",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "第二抱闸电机211",
+    "path": [
+     "转杆21",
+     "第一螺纹22",
+     "滑板24",
+     "支杆26",
+     "非磁性金属板27",
+     "第一伸缩杆3",
+     "电磁铁板311"
+    ],
+    "terminal": "电磁铁板311",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 7264,
+ "ok": true
+}

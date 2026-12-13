@@ -1,0 +1,465 @@
+{
+ "cfg": "A_F1",
+ "patent": "CN117300951B",
+ "obj": {
+  "patent_id": "CN 117300951 B",
+  "components": [],
+  "joints": [
+   {
+    "src": "第一支架31",
+    "dst": "底座1",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，与第一支架31底端铰接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第一支架31",
+    "dst": "法兰固定座2",
+    "type": "P",
+    "axis": {
+     "desc": "竖直轴线，与法兰固定座2顶端滑动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第二支架32",
+    "dst": "法兰固定座2",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，与法兰固定座2顶端铰接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第二支架32",
+    "dst": "活动座34",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，与活动座34转动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第一支架31",
+    "dst": "第二支架32",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，通过基轴33活动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "传动螺杆36",
+    "dst": "活动座34",
+    "type": "H",
+    "axis": {
+     "desc": "竖直轴线，与活动座34螺纹连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "蜗轮38",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "传动螺杆36",
+    "dst": "固定托架4",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，与固定托架4转动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "传动螺杆36",
+    "dst": "基块35",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，与基块35转动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "蜗轮38",
+    "dst": "蜗杆75",
+    "type": "G",
+    "axis": {
+     "desc": "竖直轴线，与蜗杆75啮合",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第一电机72",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第一双向螺杆71",
+    "dst": "第一电机72",
+    "type": "FIX",
+    "axis": {
+     "desc": "竖直轴线，与第一电机72输出轴固定",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第一双向螺杆71",
+    "dst": "槽腔41内壁",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，与槽腔41内壁活动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "螺母座73",
+    "dst": "第一双向螺杆71",
+    "type": "H",
+    "axis": {
+     "desc": "竖直轴线，与第一双向螺杆71螺纹连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第一双向螺杆71",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "螺母座73",
+    "dst": "槽腔41底壁",
+    "type": "P",
+    "axis": {
+     "desc": "竖直轴线，与槽腔41底壁滑动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "夹板74",
+    "dst": "螺母座73",
+    "type": "FIX",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "活动杆64",
+    "dst": "第二双向螺杆62",
+    "type": "H",
+    "axis": {
+     "desc": "竖直轴线，与第二双向螺杆62螺纹连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第二双向螺杆62",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "活动杆64",
+    "dst": "滑座61",
+    "type": "P",
+    "axis": {
+     "desc": "竖直轴线，与滑座61滑动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "支杆65",
+    "dst": "活动杆64",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，与活动杆64铰接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "支杆65",
+    "dst": "活动托架5",
+    "type": "R",
+    "axis": {
+     "desc": "竖直轴线，与活动托架5底部铰接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "滑座61",
+    "dst": "底座1",
+    "type": "P",
+    "axis": {
+     "desc": "水平轴线，与底座1上的滑轨10滑动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "滑座61",
+    "dst": "紧固螺栓11",
+    "type": "FIX",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "定位卡轨12",
+    "dst": "活动托架5",
+    "type": "FIX",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "挡板13",
+    "dst": "定位卡轨12",
+    "type": "P",
+    "axis": {
+     "desc": "水平轴线，与定位卡轨12滑动连接",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "第一电机72",
+    "path": [
+     "第一双向螺杆71",
+     "螺母座73",
+     "夹板74",
+     "蜗杆75",
+     "蜗轮38",
+     "传动螺杆36",
+     "活动座34",
+     "第二支架32",
+     "第一支架31",
+     "法兰固定座2"
+    ],
+    "terminal": "法兰固定座2",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "压力传感器81",
+    "path": [
+     "弹簧82",
+     "标杆83",
+     "第二电机63",
+     "第二双向螺杆62",
+     "活动杆64",
+     "支杆65",
+     "活动托架5"
+    ],
+    "terminal": "活动托架5",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 5039,
+ "ok": true
+}

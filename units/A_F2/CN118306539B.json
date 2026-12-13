@@ -1,0 +1,671 @@
+{
+ "cfg": "A_F2",
+ "patent": "CN118306539B",
+ "obj": {
+  "patent_id": "CN 118306539 B",
+  "components": [
+   {
+    "name": "机架（11）",
+    "mark": "11",
+    "role": "frame"
+   },
+   {
+    "name": "起吊挂钩（12）",
+    "mark": "12",
+    "role": "member"
+   },
+   {
+    "name": "线缆固定环（13）",
+    "mark": "13",
+    "role": "member"
+   },
+   {
+    "name": "内侧固定板（212）",
+    "mark": "212",
+    "role": "member"
+   },
+   {
+    "name": "驱动轮（25）",
+    "mark": "25",
+    "role": "member"
+   },
+   {
+    "name": "从动轮（214）",
+    "mark": "214",
+    "role": "member"
+   },
+   {
+    "name": "导向轮（29）",
+    "mark": "29",
+    "role": "member"
+   },
+   {
+    "name": "导向轮固定连杆（28）",
+    "mark": "28",
+    "role": "member"
+   },
+   {
+    "name": "压缩弹簧（211）",
+    "mark": "211",
+    "role": "member"
+   },
+   {
+    "name": "水平推进器（31）",
+    "mark": "31",
+    "role": "actuator"
+   },
+   {
+    "name": "竖向推进器（32）",
+    "mark": "32",
+    "role": "actuator"
+   },
+   {
+    "name": "刷盘（42）",
+    "mark": "42",
+    "role": "member"
+   },
+   {
+    "name": "空化射流盘（43）",
+    "mark": "43",
+    "role": "member"
+   },
+   {
+    "name": "防水电动伸缩杆（411）",
+    "mark": "411",
+    "role": "actuator"
+   },
+   {
+    "name": "清洗模块座A（48）",
+    "mark": "48",
+    "role": "member"
+   },
+   {
+    "name": "固定支座A（410）",
+    "mark": "410",
+    "role": "member"
+   },
+   {
+    "name": "固定支座B（412）",
+    "mark": "412",
+    "role": "member"
+   },
+   {
+    "name": "固定支座C（417）",
+    "mark": "417",
+    "role": "member"
+   },
+   {
+    "name": "固定支座D（419）",
+    "mark": "419",
+    "role": "member"
+   },
+   {
+    "name": "连杆（418）",
+    "mark": "418",
+    "role": "member"
+   },
+   {
+    "name": "限位支架（49）",
+    "mark": "49",
+    "role": "member"
+   },
+   {
+    "name": "LED灯（51）",
+    "mark": "51",
+    "role": "member"
+   },
+   {
+    "name": "摄像头（53）",
+    "mark": "53",
+    "role": "member"
+   },
+   {
+    "name": "深度传感器（55）",
+    "mark": "55",
+    "role": "member"
+   },
+   {
+    "name": "温湿度传感器（58）",
+    "mark": "58",
+    "role": "member"
+   },
+   {
+    "name": "陀螺仪（59）",
+    "mark": "59",
+    "role": "member"
+   },
+   {
+    "name": "超声测距传感器（512）",
+    "mark": "512",
+    "role": "member"
+   },
+   {
+    "name": "浮力模块（6）",
+    "mark": "6",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "机架（11）",
+    "dst": "起吊挂钩（12）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "线缆固定环（13）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "内侧固定板（212）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "内侧固定板（212）",
+    "dst": "驱动轮（25）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "内侧固定板（212）",
+    "dst": "从动轮（214）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "导向轮固定连杆（28）",
+    "dst": "导向轮（29）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "导向轮固定连杆（28）",
+    "dst": "压缩弹簧（211）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "水平推进器（31）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "竖向推进器（32）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "清洗模块座A（48）",
+    "dst": "刷盘（42）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "清洗模块座A（48）",
+    "dst": "空化射流盘（43）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "防水电动伸缩杆（411）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "机架（11）",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "防水电动伸缩杆（411）",
+    "dst": "清洗模块座A（48）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "防水电动伸缩杆（411）",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "固定支座A（410）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "固定支座B（412）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "固定支座C（417）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "固定支座D（419）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "固定支座D（419）",
+    "dst": "连杆（418）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "连杆（418）",
+    "dst": "固定支座C（417）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "限位支架（49）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "LED灯（51）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "摄像头（53）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "深度传感器（55）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "温湿度传感器（58）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "陀螺仪（59）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "超声测距传感器（512）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "机架（11）",
+    "dst": "浮力模块（6）",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "防水电动伸缩杆（411）",
+    "path": [
+     "防水电动伸缩杆（411）",
+     "清洗模块座A（48）"
+    ],
+    "terminal": "清洗模块座A（48）",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "水平推进器（31）",
+    "path": [
+     "水平推进器（31）",
+     "机架（11）"
+    ],
+    "terminal": "机架（11）",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "竖向推进器（32）",
+    "path": [
+     "竖向推进器（32）",
+     "机架（11）"
+    ],
+    "terminal": "机架（11）",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 7236,
+ "ok": true
+}

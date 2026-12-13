@@ -1,0 +1,446 @@
+{
+ "cfg": "A_F4",
+ "patent": "CN118306539B",
+ "obj": {
+  "patent_id": "CN 118306539 B",
+  "components": [
+   {
+    "name": "机架",
+    "mark": "11",
+    "role": "frame"
+   },
+   {
+    "name": "起吊挂钩",
+    "mark": "12",
+    "role": "member"
+   },
+   {
+    "name": "线缆固定环",
+    "mark": "13",
+    "role": "member"
+   },
+   {
+    "name": "内侧固定板",
+    "mark": "212",
+    "role": "member"
+   },
+   {
+    "name": "驱动轮",
+    "mark": "25",
+    "role": "member"
+   },
+   {
+    "name": "从动轮",
+    "mark": "214",
+    "role": "member"
+   },
+   {
+    "name": "导向轮",
+    "mark": "29",
+    "role": "member"
+   },
+   {
+    "name": "导向轮固定连杆",
+    "mark": "28",
+    "role": "member"
+   },
+   {
+    "name": "压缩弹簧",
+    "mark": "211",
+    "role": "member"
+   },
+   {
+    "name": "水平推进器",
+    "mark": "31",
+    "role": "actuator"
+   },
+   {
+    "name": "竖向推进器",
+    "mark": "32",
+    "role": "actuator"
+   },
+   {
+    "name": "刷盘",
+    "mark": "42",
+    "role": "member"
+   },
+   {
+    "name": "空化射流盘",
+    "mark": "43",
+    "role": "member"
+   },
+   {
+    "name": "防水电动伸缩杆",
+    "mark": "411",
+    "role": "actuator"
+   },
+   {
+    "name": "清洗模块座A",
+    "mark": "48",
+    "role": "member"
+   },
+   {
+    "name": "固定支座A",
+    "mark": "410",
+    "role": "member"
+   },
+   {
+    "name": "固定支座B",
+    "mark": "412",
+    "role": "member"
+   },
+   {
+    "name": "固定支座C",
+    "mark": "417",
+    "role": "member"
+   },
+   {
+    "name": "固定支座D",
+    "mark": "419",
+    "role": "member"
+   },
+   {
+    "name": "连杆",
+    "mark": "418",
+    "role": "member"
+   },
+   {
+    "name": "限位支架",
+    "mark": "49",
+    "role": "member"
+   },
+   {
+    "name": "限位螺栓",
+    "mark": "421",
+    "role": "member"
+   },
+   {
+    "name": "对位螺栓",
+    "mark": "422",
+    "role": "member"
+   },
+   {
+    "name": "喷管旋转座",
+    "mark": "46",
+    "role": "member"
+   },
+   {
+    "name": "喷管",
+    "mark": "45",
+    "role": "member"
+   },
+   {
+    "name": "喷头",
+    "mark": "47",
+    "role": "member"
+   },
+   {
+    "name": "射流管固定座",
+    "mark": "44",
+    "role": "member"
+   },
+   {
+    "name": "浮力模块",
+    "mark": "6",
+    "role": "member"
+   },
+   {
+    "name": "通孔",
+    "mark": "61",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "机架",
+    "dst": "起吊挂钩",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "机架",
+    "dst": "线缆固定环",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "机架",
+    "dst": "内侧固定板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "内侧固定板",
+    "dst": "导向轮固定连杆",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "导向轮固定连杆",
+    "dst": "导向轮",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "导向轮固定连杆",
+    "dst": "压缩弹簧",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "机架",
+    "dst": "水平推进器",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "机架",
+    "dst": "竖向推进器",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "清洗模块座A",
+    "dst": "刷盘",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "刷盘电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "固定支座A",
+    "dst": "防水电动伸缩杆",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "防水电动伸缩杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "防水电动伸缩杆",
+    "dst": "固定支座B",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "防水电动伸缩杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "固定支座D",
+    "dst": "连杆",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "连杆",
+    "dst": "固定支座C",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "机架",
+    "dst": "浮力模块",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "浮力模块",
+    "dst": "通孔",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "防水电动伸缩杆",
+    "path": [
+     "防水电动伸缩杆",
+     "固定支座B",
+     "清洗模块座A",
+     "刷盘"
+    ],
+    "terminal": "刷盘",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "水平推进器",
+    "path": [
+     "水平推进器",
+     "机架"
+    ],
+    "terminal": "机架",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "竖向推进器",
+    "path": [
+     "竖向推进器",
+     "机架"
+    ],
+    "terminal": "机架",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 4695,
+ "ok": true
+}

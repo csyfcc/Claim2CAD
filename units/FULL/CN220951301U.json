@@ -1,0 +1,276 @@
+{
+ "cfg": "FULL",
+ "patent": "CN220951301U",
+ "obj": {
+  "patent_id": "CN 220951301 U",
+  "components": [
+   {
+    "name": "消毒管道",
+    "mark": "1",
+    "role": "frame"
+   },
+   {
+    "name": "紫外线灯",
+    "mark": "2",
+    "role": "member"
+   },
+   {
+    "name": "螺杆",
+    "mark": "3",
+    "role": "member"
+   },
+   {
+    "name": "保护壳",
+    "mark": "4",
+    "role": "member"
+   },
+   {
+    "name": "伺服电机",
+    "mark": "5",
+    "role": "actuator"
+   },
+   {
+    "name": "输出齿轮",
+    "mark": "6",
+    "role": "member"
+   },
+   {
+    "name": "内螺纹齿轮",
+    "mark": "7",
+    "role": "member"
+   },
+   {
+    "name": "第一传动齿轮",
+    "mark": "8",
+    "role": "member"
+   },
+   {
+    "name": "环形刷",
+    "mark": "9",
+    "role": "member"
+   },
+   {
+    "name": "单滚珠",
+    "mark": "10",
+    "role": "member"
+   },
+   {
+    "name": "双滚珠",
+    "mark": "11",
+    "role": "member"
+   },
+   {
+    "name": "第二传动齿轮",
+    "mark": "12",
+    "role": "member"
+   },
+   {
+    "name": "透视窗",
+    "mark": "13",
+    "role": "member"
+   },
+   {
+    "name": "金属氧化物薄膜层",
+    "mark": "14",
+    "role": "member"
+   },
+   {
+    "name": "避光盖",
+    "mark": "15",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "消毒管道",
+    "dst": "螺杆",
+    "type": "H",
+    "axis": {
+     "desc": "水平轴线，螺杆3表面螺接在消毒管道1内侧",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "螺杆",
+    "dst": "内螺纹齿轮",
+    "type": "H",
+    "axis": {
+     "desc": "水平轴线，内螺纹齿轮7表面螺接在螺杆3表面",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "内螺纹齿轮",
+    "dst": "保护壳",
+    "type": "FIX",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "伺服电机",
+    "dst": "输出齿轮",
+    "type": "FIX",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "输出齿轮",
+    "dst": "内螺纹齿轮",
+    "type": "G",
+    "axis": {
+     "desc": "水平轴线，内螺纹齿轮7与输出齿轮6啮合连接",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "伺服电机",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "内螺纹齿轮",
+    "dst": "第一传动齿轮",
+    "type": "G",
+    "axis": {
+     "desc": "水平轴线，内螺纹齿轮7底端啮合连接有第一传动齿轮8",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "内螺纹齿轮",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "第一传动齿轮",
+    "dst": "环形刷",
+    "type": "FIX",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "环形刷",
+    "dst": "紫外线灯",
+    "type": "FIX",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "第一传动齿轮",
+    "dst": "第二传动齿轮",
+    "type": "G",
+    "axis": {
+     "desc": "水平轴线，第一传动齿轮8底端啮合连接有第二传动齿轮12",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一传动齿轮",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "透视窗",
+    "dst": "避光盖",
+    "type": "R",
+    "axis": {
+     "desc": "未给出",
+     "given": false
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "未给出",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "伺服电机",
+    "path": [
+     "伺服电机",
+     "输出齿轮",
+     "内螺纹齿轮",
+     "第一传动齿轮",
+     "环形刷",
+     "紫外线灯"
+    ],
+    "terminal": "紫外线灯",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 2928,
+ "ok": true
+}

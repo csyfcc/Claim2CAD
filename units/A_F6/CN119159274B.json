@@ -1,0 +1,674 @@
+{
+ "cfg": "A_F6",
+ "patent": "CN119159274B",
+ "obj": {
+  "patent_id": "CN 119159274 B",
+  "components": [
+   {
+    "name": "焊接设备101",
+    "mark": "",
+    "role": "frame"
+   },
+   {
+    "name": "支撑组件102",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "焊接头103",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "热量利用组件201",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "导热腔2011",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "上腔2015",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "引流组件202",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "第一转轴2021",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "第一扇叶2022",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "第三伞齿2023",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "固定板2024",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "驱动组件203",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "双轴电机2031",
+    "mark": "",
+    "role": "actuator"
+   },
+   {
+    "name": "第二转轴2033",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "第二扇叶2034",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "固定件2035",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "第一伞齿2036",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "可调节往复运动组件204",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "第三转轴2042",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "第四伞齿2041",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "调节筒2043",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "调节柱2044",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "转辊2045",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "活动条2046",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "滑杆2048",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "导向套2049",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "滚轮20410",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "弧形条205",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "安装座206",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "弧形口207",
+    "mark": "",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "焊接设备101",
+    "dst": "支撑组件102",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "焊接设备101",
+    "dst": "焊接头103",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "焊接设备101",
+    "dst": "热量利用组件201",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "热量利用组件201",
+    "dst": "导热腔2011",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "热量利用组件201",
+    "dst": "上腔2015",
+    "type": "R",
+    "axis": {
+     "desc": "上腔2015通过轴承转动安装在安装座206上",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "引流组件202",
+    "dst": "第一转轴2021",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第一转轴2021",
+    "dst": "第一扇叶2022",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第一转轴2021",
+    "dst": "第三伞齿2023",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第一转轴2021",
+    "dst": "固定板2024",
+    "type": "R",
+    "axis": {
+     "desc": "第一转轴2021通过两个轴承转动安装在两个固定板2024上",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "驱动组件203",
+    "dst": "双轴电机2031",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "双轴电机2031",
+    "dst": "第二转轴2033",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "双轴电机2031",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第二转轴2033",
+    "dst": "第二扇叶2034",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第二转轴2033",
+    "dst": "固定件2035",
+    "type": "R",
+    "axis": {
+     "desc": "上方的第二转轴2033通过轴承转动安装在固定件2035上",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "第二转轴2033",
+    "dst": "第一伞齿2036",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第二伞齿2032",
+    "dst": "第三伞齿2023",
+    "type": "G",
+    "axis": {
+     "desc": "第二伞齿2032与第三伞齿2023啮合",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第二转轴2033",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "传动比"
+    ]
+   },
+   {
+    "src": "第一伞齿2036",
+    "dst": "第四伞齿2041",
+    "type": "G",
+    "axis": {
+     "desc": "第一伞齿2036与第四伞齿2041啮合",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "第二转轴2033",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "传动比"
+    ]
+   },
+   {
+    "src": "可调节往复运动组件204",
+    "dst": "第三转轴2042",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第三转轴2042",
+    "dst": "第四伞齿2041",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "第三转轴2042",
+    "dst": "调节筒2043",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "调节筒2043",
+    "dst": "调节柱2044",
+    "type": "P",
+    "axis": {
+     "desc": "调节筒2043的内部滑动连接有调节柱2044",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "行程"
+    ]
+   },
+   {
+    "src": "调节柱2044",
+    "dst": "转辊2045",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "活动条2046",
+    "dst": "滑杆2048",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "滑杆2048",
+    "dst": "导向套2049",
+    "type": "P",
+    "axis": {
+     "desc": "滑杆2048滑动连接在导向套2049中",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "行程"
+    ]
+   },
+   {
+    "src": "滑杆2048",
+    "dst": "滚轮20410",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "滚轮20410",
+    "dst": "弧形口207",
+    "type": "F",
+    "axis": {
+     "desc": "滚轮20410设置在弧形口207中",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "弧形条205",
+    "dst": "安装座206",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "双轴电机2031",
+    "path": [
+     "双轴电机2031",
+     "第二转轴2033",
+     "第二伞齿2032",
+     "第三伞齿2023",
+     "第一转轴2021",
+     "第一扇叶2022"
+    ],
+    "terminal": "第一扇叶2022",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "双轴电机2031",
+    "path": [
+     "双轴电机2031",
+     "第二转轴2033",
+     "第一伞齿2036",
+     "第四伞齿2041",
+     "第三转轴2042",
+     "调节筒2043",
+     "调节柱2044",
+     "转辊2045",
+     "活动条2046",
+     "滑杆2048",
+     "滚轮20410"
+    ],
+    "terminal": "滚轮20410",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 7309,
+ "ok": true
+}

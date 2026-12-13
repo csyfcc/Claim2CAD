@@ -1,0 +1,18 @@
+﻿item,value,unit
+"holding force, D = 50 mm",157.1,N
+"holding force, D = 100 mm",628.3,N
+"holding force, D = 150 mm",1413.7,N
+"holding force, D = 200 mm",2513.3,N
+"holding force, D = 300 mm",5654.9,N
+single-pad diameter for 50 kN,892.1,mm
+"case 2, eight pads, D = 80 mm",3217.0,N
+"case 2, eight pads, D = 100 mm",5026.5,N
+"case 2, eight pads, D = 120 mm",7238.2,N
+"build-up time, 50 kPa absolute",0.141,s
+"build-up time, 30 kPa absolute",0.243,s
+"build-up time, 20 kPa absolute",0.325,s
+"build-up time, 10 kPa absolute",0.463,s
+"hold time after power loss, Q = 0.01 Pa m3/s",16000.0,s
+"hold time after power loss, Q = 0.1 Pa m3/s",1600.0,s
+"hold time after power loss, Q = 1.0 Pa m3/s",160.0,s
+"hold time after power loss, Q = 10.0 Pa m3/s",16.0,s

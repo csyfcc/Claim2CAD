@@ -1,0 +1,9 @@
+﻿question,solver,ordinary_attr_graph,traceslot,outcome
+Q1 computable,event angle,42.5 deg,42.5 deg,"identical, both compute it"
+Q1 computable,idle stroke,45 percent,45 percent,"identical, both compute it"
+Q1 computable,layer assignment,2 layers then 3,2 layers then 3,"identical, both compute it"
+Q2 assumption-aware,event angle,returns 42.5 deg with no assumption list,"returns 42.5 deg and lists e=45, L1=420, L3=420 as unstated, plus two adopted thresholds",ordinary graph treats the values as given attributes
+Q2 assumption-aware,idle stroke,returns 45 percent with no assumption list,returns 45 percent and lists the 138.58 mm stroke as unstated,ordinary graph cannot name the quantity the claim leaves out
+Q2 assumption-aware,layer assignment,returns the layer count with no assumption list,returns the layer count and lists the axial extents as unstated,ordinary graph cannot separate a stated interval from an imputed one
+Q3 refuse-when-missing,event angle on the second case,imputes a spring stroke of 5 mm and reports 13.3 N m,"spring stroke stays empty in F7, reports null and says the claim never states it","ordinary graph fills the gap, EGAR returns the gap as an object"
+Q3 refuse-when-missing,layer assignment on the second case,imputes hopper diameter and returns a sweep number,"diameter, stroke and rod length stay empty, returns the gap as an object",ordinary graph cannot stop at a missing value

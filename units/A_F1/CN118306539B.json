@@ -1,0 +1,223 @@
+{
+ "cfg": "A_F1",
+ "patent": "CN118306539B",
+ "obj": {
+  "patent_id": "CN 118306539 B",
+  "components": [],
+  "joints": [
+   {
+    "src": "机架11",
+    "dst": "内侧固定板212",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸"
+    ]
+   },
+   {
+    "src": "导向轮固定连杆28",
+    "dst": "内侧固定板212",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "导向轮固定连杆28",
+    "dst": "压缩弹簧211",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "导向轮29",
+    "dst": "导向轮固定连杆28",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "防水电动伸缩杆411",
+    "dst": "机架11",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "防水电动伸缩杆411",
+    "dst": "清洗模块座A48",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "清洗模块座A48",
+    "dst": "固定支座C417",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "清洗模块座A48",
+    "dst": "固定支座D419",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "固定支座D419",
+    "dst": "连杆418",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "连杆418",
+    "dst": "固定支座C417",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "刷盘42",
+    "dst": "清洗模块座A48",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "防水电动伸缩杆411",
+    "path": [
+     "防水电动伸缩杆411",
+     "清洗模块座A48",
+     "刷盘42"
+    ],
+    "terminal": "刷盘42",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 2268,
+ "ok": true
+}

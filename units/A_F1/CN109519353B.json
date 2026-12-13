@@ -1,0 +1,264 @@
+{
+ "cfg": "A_F1",
+ "patent": "CN109519353B",
+ "obj": {
+  "patent_id": "CN 109519353 B",
+  "components": [],
+  "joints": [
+   {
+    "src": "电机4",
+    "dst": "变速器3",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "变速器3",
+    "dst": "曲柄2",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "电机4",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "曲柄2",
+    "dst": "连杆1",
+    "type": "R",
+    "axis": {
+     "desc": "与曲柄2同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "曲柄2",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "连杆1",
+    "dst": "导引架503",
+    "type": "R",
+    "axis": {
+     "desc": "与连杆1同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "连杆1",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "导引架503",
+    "dst": "导引轨道501",
+    "type": "P",
+    "axis": {
+     "desc": "沿导引轨道501的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "导引架503",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "活塞杆901",
+    "dst": "导引架503",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "缓冲阀座814",
+    "dst": "阀体804",
+    "type": "P",
+    "axis": {
+     "desc": "沿阀体804的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "滑动导杆801",
+    "dst": "阀体804",
+    "type": "P",
+    "axis": {
+     "desc": "沿阀体804的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "滑动导杆801",
+    "dst": "限位顶板806",
+    "type": "P",
+    "axis": {
+     "desc": "沿阀体804的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "滑动导杆801",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "滑动导杆801",
+    "dst": "导杆下滑座802",
+    "type": "P",
+    "axis": {
+     "desc": "沿阀体804的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "滑动导杆801",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "阀芯813",
+    "dst": "滑动导杆801",
+    "type": "P",
+    "axis": {
+     "desc": "沿滑动导杆801的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   },
+   {
+    "src": "缓冲垫块810",
+    "dst": "滑动导杆801",
+    "type": "P",
+    "axis": {
+     "desc": "沿滑动导杆801的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位",
+     "行程"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "电机4",
+    "path": [
+     "变速器3",
+     "曲柄2",
+     "连杆1",
+     "导引架503",
+     "活塞杆901"
+    ],
+    "terminal": "活塞杆901",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 2612,
+ "ok": true
+}

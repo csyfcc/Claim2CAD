@@ -1,0 +1,685 @@
+{
+ "cfg": "FULL",
+ "patent": "CN115056114B",
+ "obj": {
+  "patent_id": "CN 115056114 B",
+  "components": [
+   {
+    "name": "安装板",
+    "mark": "7",
+    "role": "frame"
+   },
+   {
+    "name": "液压杆",
+    "mark": "6",
+    "role": "actuator"
+   },
+   {
+    "name": "防尘罩",
+    "mark": "1",
+    "role": "member"
+   },
+   {
+    "name": "旋转杆",
+    "mark": "12",
+    "role": "member"
+   },
+   {
+    "name": "安装块",
+    "mark": "11",
+    "role": "member"
+   },
+   {
+    "name": "转动杆",
+    "mark": "8",
+    "role": "member"
+   },
+   {
+    "name": "打磨盘",
+    "mark": "10",
+    "role": "member"
+   },
+   {
+    "name": "电机",
+    "mark": "3",
+    "role": "actuator"
+   },
+   {
+    "name": "主动齿轮",
+    "mark": "4",
+    "role": "member"
+   },
+   {
+    "name": "从动齿轮",
+    "mark": "9",
+    "role": "member"
+   },
+   {
+    "name": "固定杆",
+    "mark": "27",
+    "role": "member"
+   },
+   {
+    "name": "挡板",
+    "mark": "28",
+    "role": "member"
+   },
+   {
+    "name": "移动板",
+    "mark": "25",
+    "role": "member"
+   },
+   {
+    "name": "第一齿条",
+    "mark": "26",
+    "role": "member"
+   },
+   {
+    "name": "第一齿轮",
+    "mark": "24",
+    "role": "member"
+   },
+   {
+    "name": "驱动电机",
+    "mark": "22",
+    "role": "actuator"
+   },
+   {
+    "name": "调节杆",
+    "mark": "21",
+    "role": "member"
+   },
+   {
+    "name": "限位板",
+    "mark": "20",
+    "role": "member"
+   },
+   {
+    "name": "滑动板",
+    "mark": "53",
+    "role": "member"
+   },
+   {
+    "name": "第二齿轮",
+    "mark": "52",
+    "role": "member"
+   },
+   {
+    "name": "齿牙组",
+    "mark": "54",
+    "role": "member"
+   },
+   {
+    "name": "电动伸缩杆",
+    "mark": "55",
+    "role": "actuator"
+   },
+   {
+    "name": "连接杆",
+    "mark": "56",
+    "role": "member"
+   },
+   {
+    "name": "连接板",
+    "mark": "57",
+    "role": "member"
+   },
+   {
+    "name": "活动板",
+    "mark": "131",
+    "role": "member"
+   },
+   {
+    "name": "挤压杆",
+    "mark": "135",
+    "role": "member"
+   },
+   {
+    "name": "弹簧",
+    "mark": "130",
+    "role": "member"
+   },
+   {
+    "name": "固定板",
+    "mark": "114",
+    "role": "member"
+   },
+   {
+    "name": "第一磁铁块",
+    "mark": "132",
+    "role": "member"
+   },
+   {
+    "name": "第二磁铁块",
+    "mark": "133",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "安装板",
+    "dst": "液压杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "液压杆",
+    "dst": "防尘罩",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "防尘罩",
+    "dst": "旋转杆",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "旋转杆",
+    "dst": "安装块",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "安装块",
+    "dst": "转动杆",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L2",
+    "driver": "主动齿轮",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "转动杆",
+    "dst": "打磨盘",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "防尘罩",
+    "dst": "电机",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "电机",
+    "dst": "主动齿轮",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "主动齿轮",
+    "dst": "从动齿轮",
+    "type": "G",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L3",
+    "driver": "主动齿轮",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "固定杆",
+    "dst": "挡板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "固定杆",
+    "dst": "移动板",
+    "type": "P",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L4",
+    "driver": "驱动电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "移动板",
+    "dst": "第一齿条",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "移动板",
+    "dst": "第一齿轮",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L5",
+    "driver": "驱动电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "移动板",
+    "dst": "调节杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "调节杆",
+    "dst": "电机",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "滑动板",
+    "dst": "第二齿轮",
+    "type": "R",
+    "axis": {
+     "desc": "竖直",
+     "given": true
+    },
+    "layer": "L6",
+    "driver": "电动伸缩杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "滑动板",
+    "dst": "齿牙组",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "滑动板",
+    "dst": "连接杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "连接杆",
+    "dst": "连接板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "防尘罩",
+    "dst": "电动伸缩杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "电动伸缩杆",
+    "dst": "连接板",
+    "type": "P",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "L7",
+    "driver": "电动伸缩杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "活动板",
+    "dst": "挤压杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "活动板",
+    "dst": "弹簧",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "固定板",
+    "dst": "第一磁铁块",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "固定板",
+    "dst": "第二磁铁块",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "活动板",
+    "dst": "第一磁铁块",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "液压杆",
+    "path": [
+     "防尘罩",
+     "旋转杆",
+     "安装块",
+     "转动杆",
+     "打磨盘"
+    ],
+    "terminal": "打磨盘",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "电机",
+    "path": [
+     "主动齿轮",
+     "从动齿轮",
+     "转动杆",
+     "打磨盘"
+    ],
+    "terminal": "打磨盘",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "驱动电机",
+    "path": [
+     "移动板",
+     "调节杆",
+     "电机"
+    ],
+    "terminal": "电机",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "D",
+    "input": "电动伸缩杆",
+    "path": [
+     "连接板",
+     "连接杆",
+     "滑动板",
+     "第二齿轮",
+     "旋转杆",
+     "安装块",
+     "转动杆",
+     "打磨盘"
+    ],
+    "terminal": "打磨盘",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 6851,
+ "ok": true
+}

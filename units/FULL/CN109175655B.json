@@ -1,0 +1,623 @@
+{
+ "cfg": "FULL",
+ "patent": "CN109175655B",
+ "obj": {
+  "patent_id": "CN 109175655 B",
+  "components": [
+   {
+    "name": "支撑架65",
+    "mark": "65",
+    "role": "frame"
+   },
+   {
+    "name": "旋转条板61",
+    "mark": "61",
+    "role": "member"
+   },
+   {
+    "name": "气夹62",
+    "mark": "62",
+    "role": "member"
+   },
+   {
+    "name": "铰接轴63",
+    "mark": "63",
+    "role": "member"
+   },
+   {
+    "name": "驱动电杆64",
+    "mark": "64",
+    "role": "actuator"
+   },
+   {
+    "name": "限位弧框66",
+    "mark": "66",
+    "role": "member"
+   },
+   {
+    "name": "限位柱头67",
+    "mark": "67",
+    "role": "member"
+   },
+   {
+    "name": "承托平台41",
+    "mark": "41",
+    "role": "member"
+   },
+   {
+    "name": "第一驱动电机421",
+    "mark": "421",
+    "role": "actuator"
+   },
+   {
+    "name": "第一丝杆422",
+    "mark": "422",
+    "role": "member"
+   },
+   {
+    "name": "滑块423",
+    "mark": "423",
+    "role": "member"
+   },
+   {
+    "name": "第一V型顶持块424",
+    "mark": "424",
+    "role": "member"
+   },
+   {
+    "name": "限位杆431",
+    "mark": "431",
+    "role": "member"
+   },
+   {
+    "name": "导向套432",
+    "mark": "432",
+    "role": "member"
+   },
+   {
+    "name": "复位弹簧433",
+    "mark": "433",
+    "role": "member"
+   },
+   {
+    "name": "第二V型顶持块434",
+    "mark": "434",
+    "role": "member"
+   },
+   {
+    "name": "齿盘51",
+    "mark": "51",
+    "role": "member"
+   },
+   {
+    "name": "第二驱动电机52",
+    "mark": "52",
+    "role": "actuator"
+   },
+   {
+    "name": "齿轮53",
+    "mark": "53",
+    "role": "member"
+   },
+   {
+    "name": "排列框71",
+    "mark": "71",
+    "role": "member"
+   },
+   {
+    "name": "驱动电缸72",
+    "mark": "72",
+    "role": "actuator"
+   },
+   {
+    "name": "顶持板73",
+    "mark": "73",
+    "role": "member"
+   },
+   {
+    "name": "导向杆74",
+    "mark": "74",
+    "role": "member"
+   },
+   {
+    "name": "缓冲弹簧75",
+    "mark": "75",
+    "role": "member"
+   },
+   {
+    "name": "接近传感器8",
+    "mark": "8",
+    "role": "member"
+   },
+   {
+    "name": "吸水口9",
+    "mark": "9",
+    "role": "workpiece"
+   },
+   {
+    "name": "分流片10",
+    "mark": "10",
+    "role": "workpiece"
+   },
+   {
+    "name": "焊接夹头31",
+    "mark": "31",
+    "role": "member"
+   },
+   {
+    "name": "第三驱动电机32",
+    "mark": "32",
+    "role": "actuator"
+   },
+   {
+    "name": "第二丝杆33",
+    "mark": "33",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "支撑架65",
+    "dst": "旋转条板61",
+    "type": "R",
+    "axis": {
+     "desc": "水平设置的铰接轴63",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "旋转条板61",
+    "dst": "气夹62",
+    "type": "FIX",
+    "axis": {
+     "desc": "旋转条板61的一端",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "旋转条板61",
+    "dst": "驱动电杆64",
+    "type": "R",
+    "axis": {
+     "desc": "旋转条板61的中段",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "驱动电杆64",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "驱动电杆64",
+    "dst": "支撑架65",
+    "type": "R",
+    "axis": {
+     "desc": "驱动电杆64的末端",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "驱动电杆64",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "旋转条板61",
+    "dst": "限位柱头67",
+    "type": "FIX",
+    "axis": {
+     "desc": "旋转条板61的中段",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "限位柱头67",
+    "dst": "限位弧框66",
+    "type": "P",
+    "axis": {
+     "desc": "限位弧框66的圆周",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "旋转条板61",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第一驱动电机421",
+    "dst": "第一丝杆422",
+    "type": "FIX",
+    "axis": {
+     "desc": "第一驱动电机421的输出轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一驱动电机421",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "第一丝杆422",
+    "dst": "滑块423",
+    "type": "H",
+    "axis": {
+     "desc": "第一丝杆422的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一丝杆422",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "滑块423",
+    "dst": "承托平台41",
+    "type": "P",
+    "axis": {
+     "desc": "承托平台41的滑槽",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第一丝杆422",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "滑块423",
+    "dst": "第一V型顶持块424",
+    "type": "FIX",
+    "axis": {
+     "desc": "滑块423靠近承托平台41的圆心的一端",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "滑块423",
+    "dst": "限位杆431",
+    "type": "R",
+    "axis": {
+     "desc": "导向套432",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "复位弹簧433",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "限位杆431",
+    "dst": "导向套432",
+    "type": "P",
+    "axis": {
+     "desc": "导向套432",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "复位弹簧433",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "限位杆431",
+    "dst": "第二V型顶持块434",
+    "type": "FIX",
+    "axis": {
+     "desc": "限位杆431靠近承托平台41的圆心的一端",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "齿盘51",
+    "dst": "承托平台41",
+    "type": "FIX",
+    "axis": {
+     "desc": "齿盘51的底部",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "齿盘51",
+    "dst": "圆环型滑道",
+    "type": "P",
+    "axis": {
+     "desc": "圆环型滑道",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第二驱动电机52",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "第二驱动电机52",
+    "dst": "齿轮53",
+    "type": "FIX",
+    "axis": {
+     "desc": "第二驱动电机52的输出端",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第二驱动电机52",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "齿轮53",
+    "dst": "齿盘51",
+    "type": "G",
+    "axis": {
+     "desc": "齿轮53与齿盘51啮合",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第二驱动电机52",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "排列框71",
+    "dst": "顶持板73",
+    "type": "P",
+    "axis": {
+     "desc": "两个导向杆74",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "驱动电缸72",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "排列框71",
+    "dst": "导向杆74",
+    "type": "FIX",
+    "axis": {
+     "desc": "排列框71的长度方向",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "导向杆74",
+    "dst": "顶持板73",
+    "type": "P",
+    "axis": {
+     "desc": "导向杆74",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "驱动电缸72",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "导向杆74",
+    "dst": "缓冲弹簧75",
+    "type": "FIX",
+    "axis": {
+     "desc": "导向杆74",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "第三驱动电机32",
+    "dst": "第二丝杆33",
+    "type": "FIX",
+    "axis": {
+     "desc": "第三驱动电机32的输出端",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第三驱动电机32",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "第二丝杆33",
+    "dst": "焊接夹头31",
+    "type": "H",
+    "axis": {
+     "desc": "第二丝杆33的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "第三驱动电机32",
+    "event": {
+     "desc": "given=false",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "驱动电杆64",
+    "path": [
+     "旋转条板61",
+     "气夹62"
+    ],
+    "terminal": "气夹62",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "第一驱动电机421",
+    "path": [
+     "第一丝杆422",
+     "滑块423",
+     "第一V型顶持块424"
+    ],
+    "terminal": "第一V型顶持块424",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "第一驱动电机421",
+    "path": [
+     "第一丝杆422",
+     "滑块423",
+     "限位杆431",
+     "第二V型顶持块434"
+    ],
+    "terminal": "第二V型顶持块434",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "D",
+    "input": "第二驱动电机52",
+    "path": [
+     "齿轮53",
+     "齿盘51",
+     "承托平台41"
+    ],
+    "terminal": "承托平台41",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "E",
+    "input": "驱动电缸72",
+    "path": [
+     "排列框71",
+     "顶持板73"
+    ],
+    "terminal": "顶持板73",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "F",
+    "input": "第三驱动电机32",
+    "path": [
+     "第二丝杆33",
+     "焊接夹头31"
+    ],
+    "terminal": "焊接夹头31",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 7062,
+ "ok": true
+}

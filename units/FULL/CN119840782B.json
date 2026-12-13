@@ -1,0 +1,704 @@
+{
+ "cfg": "FULL",
+ "patent": "CN119840782B",
+ "obj": {
+  "patent_id": "CN 119840782 B",
+  "components": [
+   {
+    "name": "甲板主体",
+    "mark": "1",
+    "role": "frame"
+   },
+   {
+    "name": "安装座",
+    "mark": "2",
+    "role": "member"
+   },
+   {
+    "name": "卷辊",
+    "mark": "3",
+    "role": "member"
+   },
+   {
+    "name": "电机一",
+    "mark": "4",
+    "role": "actuator"
+   },
+   {
+    "name": "钢丝绳",
+    "mark": "5",
+    "role": "member"
+   },
+   {
+    "name": "锁定杆",
+    "mark": "6",
+    "role": "member"
+   },
+   {
+    "name": "插杆",
+    "mark": "7",
+    "role": "member"
+   },
+   {
+    "name": "筒体",
+    "mark": "8",
+    "role": "member"
+   },
+   {
+    "name": "遮盖板",
+    "mark": "9",
+    "role": "member"
+   },
+   {
+    "name": "滑轮",
+    "mark": "10",
+    "role": "member"
+   },
+   {
+    "name": "电机二",
+    "mark": "11",
+    "role": "actuator"
+   },
+   {
+    "name": "凹槽块",
+    "mark": "12",
+    "role": "member"
+   },
+   {
+    "name": "电机三",
+    "mark": "13",
+    "role": "actuator"
+   },
+   {
+    "name": "齿轮",
+    "mark": "14",
+    "role": "member"
+   },
+   {
+    "name": "电机四",
+    "mark": "15",
+    "role": "actuator"
+   },
+   {
+    "name": "通孔",
+    "mark": "16",
+    "role": "member"
+   },
+   {
+    "name": "固定板",
+    "mark": "17",
+    "role": "member"
+   },
+   {
+    "name": "转动杆",
+    "mark": "18",
+    "role": "member"
+   },
+   {
+    "name": "固定块",
+    "mark": "19",
+    "role": "member"
+   },
+   {
+    "name": "压力传感器",
+    "mark": "20",
+    "role": "member"
+   },
+   {
+    "name": "电机五",
+    "mark": "21",
+    "role": "actuator"
+   },
+   {
+    "name": "蜗齿",
+    "mark": "22",
+    "role": "member"
+   },
+   {
+    "name": "蜗轮",
+    "mark": "23",
+    "role": "member"
+   },
+   {
+    "name": "螺纹杆",
+    "mark": "24",
+    "role": "member"
+   },
+   {
+    "name": "螺纹块",
+    "mark": "25",
+    "role": "member"
+   },
+   {
+    "name": "连杆",
+    "mark": "26",
+    "role": "member"
+   },
+   {
+    "name": "调节板",
+    "mark": "27",
+    "role": "member"
+   },
+   {
+    "name": "滑柱",
+    "mark": "28",
+    "role": "member"
+   },
+   {
+    "name": "弹簧阻尼器",
+    "mark": "29",
+    "role": "member"
+   },
+   {
+    "name": "滑轨",
+    "mark": "30",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "甲板主体",
+    "dst": "安装座",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "安装座",
+    "dst": "卷辊",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "电机一",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "卷辊",
+    "dst": "钢丝绳",
+    "type": "F",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "卷辊",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "钢丝绳",
+    "dst": "锁定杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "锁定杆",
+    "dst": "插杆",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "电机二",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "锁定杆",
+    "dst": "筒体",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "筒体",
+    "dst": "遮盖板",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "齿轮",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "筒体",
+    "dst": "滑轮",
+    "type": "F",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "滑轮",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "电机一",
+    "dst": "卷辊",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "电机二",
+    "dst": "插杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "电机三",
+    "dst": "齿轮",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "齿轮",
+    "dst": "遮盖板",
+    "type": "G",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "电机三",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "电机四",
+    "dst": "螺纹杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "螺纹杆",
+    "dst": "螺纹块",
+    "type": "H",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "电机四",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "螺纹块",
+    "dst": "连杆",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "螺纹块",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "连杆",
+    "dst": "调节板",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "连杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "调节板",
+    "dst": "滑柱",
+    "type": "P",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "调节板",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "滑柱",
+    "dst": "固定板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "固定板",
+    "dst": "滑轮",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "转动杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "固定板",
+    "dst": "弹簧阻尼器",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "弹簧阻尼器",
+    "dst": "固定板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "固定板",
+    "dst": "转动杆",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "电机五",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "转动杆",
+    "dst": "蜗齿",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "蜗齿",
+    "dst": "蜗轮",
+    "type": "G",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "转动杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴",
+     "层位"
+    ]
+   },
+   {
+    "src": "蜗轮",
+    "dst": "滑轮",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "固定块",
+    "dst": "压力传感器",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "电机一",
+    "path": [
+     "卷辊",
+     "钢丝绳",
+     "锁定杆",
+     "筒体"
+    ],
+    "terminal": "筒体",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "电机二",
+    "path": [
+     "插杆"
+    ],
+    "terminal": "插杆",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "电机三",
+    "path": [
+     "齿轮",
+     "遮盖板"
+    ],
+    "terminal": "遮盖板",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "D",
+    "input": "电机四",
+    "path": [
+     "螺纹杆",
+     "螺纹块",
+     "连杆",
+     "调节板",
+     "滑柱",
+     "固定板",
+     "滑轮"
+    ],
+    "terminal": "滑轮",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "E",
+    "input": "电机五",
+    "path": [
+     "转动杆",
+     "蜗齿",
+     "蜗轮",
+     "滑轮"
+    ],
+    "terminal": "滑轮",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 6920,
+ "ok": true
+}

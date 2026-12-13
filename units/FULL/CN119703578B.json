@@ -1,0 +1,986 @@
+{
+ "cfg": "FULL",
+ "patent": "CN119703578B",
+ "obj": {
+  "patent_id": "CN 119703578 B",
+  "components": [
+   {
+    "name": "装配式支架",
+    "mark": "101",
+    "role": "frame"
+   },
+   {
+    "name": "定位贴合轴",
+    "mark": "201",
+    "role": "member"
+   },
+   {
+    "name": "柔性定位带",
+    "mark": "202",
+    "role": "member"
+   },
+   {
+    "name": "连接定位块",
+    "mark": "203",
+    "role": "member"
+   },
+   {
+    "name": "定位伸缩气缸",
+    "mark": "204",
+    "role": "actuator"
+   },
+   {
+    "name": "安装底板",
+    "mark": "205",
+    "role": "frame"
+   },
+   {
+    "name": "卡轮卡柱",
+    "mark": "206",
+    "role": "member"
+   },
+   {
+    "name": "定位卡槽",
+    "mark": "208",
+    "role": "member"
+   },
+   {
+    "name": "移动连接座",
+    "mark": "301",
+    "role": "member"
+   },
+   {
+    "name": "转动连接轴",
+    "mark": "303",
+    "role": "member"
+   },
+   {
+    "name": "强摩擦滚轮",
+    "mark": "304",
+    "role": "member"
+   },
+   {
+    "name": "蜗轮",
+    "mark": "305",
+    "role": "member"
+   },
+   {
+    "name": "蜗杆",
+    "mark": "306",
+    "role": "member"
+   },
+   {
+    "name": "齿轮一",
+    "mark": "308",
+    "role": "member"
+   },
+   {
+    "name": "齿轮二",
+    "mark": "309",
+    "role": "member"
+   },
+   {
+    "name": "伺服电机",
+    "mark": "310",
+    "role": "actuator"
+   },
+   {
+    "name": "连接卡头",
+    "mark": "311",
+    "role": "member"
+   },
+   {
+    "name": "伸缩气缸一",
+    "mark": "312",
+    "role": "actuator"
+   },
+   {
+    "name": "支撑连接座",
+    "mark": "313",
+    "role": "member"
+   },
+   {
+    "name": "伸缩气缸二",
+    "mark": "314",
+    "role": "actuator"
+   },
+   {
+    "name": "弹性连接筒",
+    "mark": "315",
+    "role": "member"
+   },
+   {
+    "name": "连接滑柱",
+    "mark": "316",
+    "role": "member"
+   },
+   {
+    "name": "安装转轴",
+    "mark": "317",
+    "role": "member"
+   },
+   {
+    "name": "连接压辊",
+    "mark": "318",
+    "role": "member"
+   },
+   {
+    "name": "控制器",
+    "mark": "319",
+    "role": "actuator"
+   },
+   {
+    "name": "定位套筒",
+    "mark": "320",
+    "role": "member"
+   },
+   {
+    "name": "支撑曲臂",
+    "mark": "321",
+    "role": "member"
+   },
+   {
+    "name": "角度调节槽",
+    "mark": "322",
+    "role": "member"
+   },
+   {
+    "name": "定位转动连杆",
+    "mark": "323",
+    "role": "member"
+   },
+   {
+    "name": "偏转连接杆",
+    "mark": "334",
+    "role": "member"
+   },
+   {
+    "name": "转动座二",
+    "mark": "333",
+    "role": "member"
+   },
+   {
+    "name": "适配顶板",
+    "mark": "330",
+    "role": "member"
+   },
+   {
+    "name": "转动连接杆",
+    "mark": "331",
+    "role": "member"
+   },
+   {
+    "name": "定位卡轮",
+    "mark": "332",
+    "role": "member"
+   },
+   {
+    "name": "限位挡板",
+    "mark": "335",
+    "role": "member"
+   },
+   {
+    "name": "卡臂卡槽",
+    "mark": "336",
+    "role": "member"
+   },
+   {
+    "name": "电动伸缩杆",
+    "mark": "401",
+    "role": "actuator"
+   },
+   {
+    "name": "转动安装头",
+    "mark": "402",
+    "role": "member"
+   },
+   {
+    "name": "转动座三",
+    "mark": "403",
+    "role": "member"
+   },
+   {
+    "name": "安装限位板",
+    "mark": "404",
+    "role": "member"
+   },
+   {
+    "name": "限位卡臂",
+    "mark": "405",
+    "role": "member"
+   },
+   {
+    "name": "自适应连接弹簧",
+    "mark": "406",
+    "role": "member"
+   },
+   {
+    "name": "焊接防护前板",
+    "mark": "407",
+    "role": "member"
+   },
+   {
+    "name": "连接杆一",
+    "mark": "408",
+    "role": "member"
+   },
+   {
+    "name": "滚轮一",
+    "mark": "409",
+    "role": "member"
+   },
+   {
+    "name": "连接杆二",
+    "mark": "410",
+    "role": "member"
+   },
+   {
+    "name": "滚轮二",
+    "mark": "411",
+    "role": "member"
+   },
+   {
+    "name": "焊枪",
+    "mark": "414",
+    "role": "member"
+   },
+   {
+    "name": "滑动限位套筒",
+    "mark": "415",
+    "role": "member"
+   },
+   {
+    "name": "安装卡筒",
+    "mark": "416",
+    "role": "member"
+   },
+   {
+    "name": "转动座四",
+    "mark": "417",
+    "role": "member"
+   },
+   {
+    "name": "偏转牵引杆",
+    "mark": "418",
+    "role": "member"
+   },
+   {
+    "name": "转动座五",
+    "mark": "419",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "装配式支架",
+    "dst": "定位伸缩气缸",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "定位伸缩气缸",
+    "dst": "连接定位块",
+    "type": "H",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "定位伸缩气缸",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "连接定位块",
+    "dst": "柔性定位带",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "柔性定位带",
+    "dst": "定位贴合轴",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "移动连接座",
+    "dst": "转动连接轴",
+    "type": "R",
+    "axis": {
+     "desc": "水平",
+     "given": true
+    },
+    "layer": "unstated",
+    "driver": "蜗轮",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "转动连接轴",
+    "dst": "强摩擦滚轮",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "伺服电机",
+    "dst": "齿轮二",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "伺服电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "齿轮二",
+    "dst": "齿轮一",
+    "type": "G",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "伺服电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "齿轮一",
+    "dst": "蜗杆",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "伺服电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "蜗杆",
+    "dst": "蜗轮",
+    "type": "G",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "伺服电机",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "传动比"
+    ]
+   },
+   {
+    "src": "支撑连接座",
+    "dst": "伸缩气缸一",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "支撑连接座",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "伸缩气缸一",
+    "dst": "连接卡头",
+    "type": "H",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "伸缩气缸一",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "支撑连接座",
+    "dst": "伸缩气缸二",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "支撑连接座",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "伸缩气缸二",
+    "dst": "弹性连接筒",
+    "type": "H",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "伸缩气缸二",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "弹性连接筒",
+    "dst": "连接滑柱",
+    "type": "P",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "伸缩气缸二",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "连接滑柱",
+    "dst": "安装转轴",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "安装转轴",
+    "dst": "连接压辊",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "支撑曲臂",
+    "dst": "定位转动连杆",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "定位转动连杆",
+    "dst": "偏转连接杆",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "偏转连接杆",
+    "dst": "转动座二",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "转动座二",
+    "dst": "适配顶板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "适配顶板",
+    "dst": "转动连接杆",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "转动连接杆",
+    "dst": "定位卡轮",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "安装限位板",
+    "dst": "限位卡臂",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "安装限位板",
+    "dst": "自适应连接弹簧",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "自适应连接弹簧",
+    "dst": "焊接防护前板",
+    "type": "F",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "焊接防护前板",
+    "dst": "连接杆一",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "焊接防护前板",
+    "dst": "连接杆二",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "连接杆一",
+    "dst": "滚轮一",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "连接杆二",
+    "dst": "滚轮二",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "电动伸缩杆",
+    "dst": "转动安装头",
+    "type": "H",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "电动伸缩杆",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "转动安装头",
+    "dst": "转动座三",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "转动座三",
+    "dst": "安装限位板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "焊枪",
+    "dst": "滑动限位套筒",
+    "type": "P",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "安装卡筒",
+    "dst": "转动座四",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   },
+   {
+    "src": "转动座四",
+    "dst": "偏转牵引杆",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "偏转牵引杆",
+    "dst": "转动座五",
+    "type": "R",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "转动座五",
+    "dst": "安装限位板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": []
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "伺服电机",
+    "path": [
+     "齿轮二",
+     "齿轮一",
+     "蜗杆",
+     "蜗轮",
+     "转动连接轴",
+     "强摩擦滚轮"
+    ],
+    "terminal": "强摩擦滚轮",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "伸缩气缸一",
+    "path": [
+     "连接卡头"
+    ],
+    "terminal": "连接卡头",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "伸缩气缸二",
+    "path": [
+     "弹性连接筒",
+     "连接滑柱",
+     "安装转轴",
+     "连接压辊"
+    ],
+    "terminal": "连接压辊",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "D",
+    "input": "电动伸缩杆",
+    "path": [
+     "转动安装头",
+     "转动座三",
+     "安装限位板",
+     "自适应连接弹簧",
+     "焊接防护前板",
+     "连接杆一",
+     "滚轮一",
+     "连接杆二",
+     "滚轮二"
+    ],
+    "terminal": "滚轮二",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 10433,
+ "ok": true
+}

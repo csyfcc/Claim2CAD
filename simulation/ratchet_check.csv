@@ -1,0 +1,7 @@
+﻿item,computed,allowable_or_reference,unit,utilisation_pct
+tooth flank contact stress,180.1,400.0,MPa,45
+tooth root bending stress,267.5,300.0,MPa,89
+tooth pressure angle,8.0,8.5,°,94
+pawl splay load,15.0,16.2,kN,93
+release torque,6.42,-,"kN·m",-
+normal force,108.1,-,"kN",-

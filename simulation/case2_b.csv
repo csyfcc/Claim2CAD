@@ -1,0 +1,8 @@
+﻿item,value,unit,note
+Sealed area required by the 50 kN duty,0.625,m2,computed
+Pad diameter required at eight points,315.4,mm,computed
+Holding force of eight pads of 100 mm,5027.0,N,computed
+Ratio of the duty to eight pads of 100 mm,9.9,-,computed
+Evacuation time to 20 kPa absolute,0.325,s,"computed, 2 L at 10 L/s"
+Sealed volume for a 24 h hold at 0.1 Pa m3/s,0.108,m3,computed
+Screw torque if the vent lags by 5 mm,13.3,N m,"computed, 5 mm lead, 0.30 efficiency"

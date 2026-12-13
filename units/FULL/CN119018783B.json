@@ -1,0 +1,547 @@
+{
+ "cfg": "FULL",
+ "patent": "CN119018783B",
+ "obj": {
+  "patent_id": "CN 119018783 B",
+  "components": [
+   {
+    "name": "吊装滑轮组",
+    "mark": "1",
+    "role": "member"
+   },
+   {
+    "name": "加强保护壳",
+    "mark": "201",
+    "role": "member"
+   },
+   {
+    "name": "加强活动臂",
+    "mark": "202",
+    "role": "member"
+   },
+   {
+    "name": "液压缸",
+    "mark": "203",
+    "role": "actuator"
+   },
+   {
+    "name": "十字柱储油器",
+    "mark": "204",
+    "role": "member"
+   },
+   {
+    "name": "立体穿槽",
+    "mark": "205",
+    "role": "member"
+   },
+   {
+    "name": "阻挡板",
+    "mark": "206",
+    "role": "member"
+   },
+   {
+    "name": "分离式箱体",
+    "mark": "3",
+    "role": "member"
+   },
+   {
+    "name": "框架",
+    "mark": "301",
+    "role": "member"
+   },
+   {
+    "name": "加固钢板",
+    "mark": "302",
+    "role": "member"
+   },
+   {
+    "name": "固定板",
+    "mark": "303",
+    "role": "member"
+   },
+   {
+    "name": "活动板",
+    "mark": "304",
+    "role": "member"
+   },
+   {
+    "name": "椭圆长槽",
+    "mark": "305",
+    "role": "member"
+   },
+   {
+    "name": "螺柱",
+    "mark": "306",
+    "role": "member"
+   },
+   {
+    "name": "折叠式手动螺帽",
+    "mark": "307",
+    "role": "member"
+   },
+   {
+    "name": "气囊",
+    "mark": "308",
+    "role": "member"
+   },
+   {
+    "name": "快接气阀",
+    "mark": "309",
+    "role": "member"
+   },
+   {
+    "name": "缓冲阻尼组件",
+    "mark": "4",
+    "role": "member"
+   },
+   {
+    "name": "伸缩杆",
+    "mark": "401",
+    "role": "member"
+   },
+   {
+    "name": "阻尼杆",
+    "mark": "402",
+    "role": "member"
+   },
+   {
+    "name": "钢缆",
+    "mark": "5",
+    "role": "member"
+   },
+   {
+    "name": "缓冲轮",
+    "mark": "6",
+    "role": "member"
+   },
+   {
+    "name": "支臂",
+    "mark": "601",
+    "role": "member"
+   },
+   {
+    "name": "滚轮",
+    "mark": "602",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "吊装滑轮组",
+    "dst": "加强保护壳",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "加强保护壳",
+    "dst": "加强活动臂",
+    "type": "R",
+    "axis": {
+     "desc": "与加强保护壳的立体穿槽侧壁同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "液压缸",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "加强保护壳",
+    "dst": "立体穿槽",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "液压缸",
+    "dst": "十字柱储油器",
+    "type": "R",
+    "axis": {
+     "desc": "与十字柱储油器同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "液压缸",
+    "dst": "加强活动臂",
+    "type": "R",
+    "axis": {
+     "desc": "与加强活动臂同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "缓冲阻尼组件",
+    "dst": "加强活动臂",
+    "type": "R",
+    "axis": {
+     "desc": "与加强活动臂同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "缓冲阻尼组件",
+    "dst": "分离式箱体",
+    "type": "R",
+    "axis": {
+     "desc": "与分离式箱体同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "分离式箱体",
+    "dst": "框架",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "框架",
+    "dst": "加固钢板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "框架",
+    "dst": "固定板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "框架",
+    "dst": "活动板",
+    "type": "R",
+    "axis": {
+     "desc": "与框架同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "活动板",
+    "dst": "椭圆长槽",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "螺柱",
+    "dst": "椭圆长槽",
+    "type": "R",
+    "axis": {
+     "desc": "与椭圆长槽同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "螺柱",
+    "dst": "折叠式手动螺帽",
+    "type": "R",
+    "axis": {
+     "desc": "与螺柱同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "分离式箱体",
+    "dst": "气囊",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "分离式箱体",
+    "dst": "快接气阀",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "钢缆",
+    "dst": "加强保护壳",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "钢缆",
+    "dst": "加固钢板",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "同轴"
+    ]
+   },
+   {
+    "src": "缓冲轮",
+    "dst": "加固钢板",
+    "type": "R",
+    "axis": {
+     "desc": "与加固钢板同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "缓冲轮",
+    "dst": "支臂",
+    "type": "R",
+    "axis": {
+     "desc": "与支臂同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   },
+   {
+    "src": "支臂",
+    "dst": "滚轮",
+    "type": "R",
+    "axis": {
+     "desc": "与滚轮同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "passive",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "行程"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "液压缸",
+    "path": [
+     "液压缸",
+     "加强活动臂",
+     "缓冲阻尼组件",
+     "分离式箱体"
+    ],
+    "terminal": "分离式箱体",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "钢缆",
+    "path": [
+     "钢缆",
+     "加固钢板",
+     "分离式箱体"
+    ],
+    "terminal": "分离式箱体",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "C",
+    "input": "支臂",
+    "path": [
+     "支臂",
+     "滚轮",
+     "缓冲轮"
+    ],
+    "terminal": "缓冲轮",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 5704,
+ "ok": true
+}

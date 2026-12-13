@@ -1,0 +1,330 @@
+{
+ "cfg": "A_F5",
+ "patent": "CN109519353B",
+ "obj": {
+  "patent_id": "CN 109519353 B",
+  "components": [
+   {
+    "name": "电机4",
+    "mark": "",
+    "role": "actuator"
+   },
+   {
+    "name": "变速器3",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "曲柄2",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "连杆1",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "往复导引器5",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "导引轨道501",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "导引架503",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "活塞泵9",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "活塞杆901",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "单向阀8",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "阀体804",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "缓冲阀座814",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "缓冲弹簧座803",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "滑动导杆801",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "限位顶板806",
+    "mark": "",
+    "role": "member"
+   },
+   {
+    "name": "阀芯813",
+    "mark": "",
+    "role": "member"
+   }
+  ],
+  "joints": [
+   {
+    "src": "电机4",
+    "dst": "变速器3",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "变速器3",
+    "dst": "曲柄2",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "曲柄2",
+    "dst": "连杆1",
+    "type": "R",
+    "axis": {
+     "desc": "与曲柄2的旋转轴线同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "连杆1",
+    "dst": "导引架503",
+    "type": "R",
+    "axis": {
+     "desc": "与连杆1的旋转轴线同轴",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "导引架503",
+    "dst": "往复导引器5",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "往复导引器5",
+    "dst": "活塞杆901",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "活塞杆901",
+    "dst": "活塞泵9",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "阀体804",
+    "dst": "缓冲阀座814",
+    "type": "P",
+    "axis": {
+     "desc": "沿阀体804的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "阀体804",
+    "dst": "缓冲弹簧座803",
+    "type": "FIX",
+    "axis": {
+     "desc": "",
+     "given": false
+    },
+    "layer": "unstated",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "滑动导杆801",
+    "dst": "限位顶板806",
+    "type": "P",
+    "axis": {
+     "desc": "沿阀体804的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   },
+   {
+    "src": "滑动导杆801",
+    "dst": "阀芯813",
+    "type": "P",
+    "axis": {
+     "desc": "沿滑动导杆801的中心线",
+     "given": true
+    },
+    "layer": "L1",
+    "driver": "",
+    "event": {
+     "desc": "",
+     "given": false
+    },
+    "missing": [
+     "尺寸",
+     "相位"
+    ]
+   }
+  ],
+  "chains": [
+   {
+    "id": "A",
+    "input": "电机4",
+    "path": [
+     "变速器3",
+     "曲柄2",
+     "连杆1",
+     "导引架503",
+     "往复导引器5",
+     "活塞杆901",
+     "活塞泵9"
+    ],
+    "terminal": "活塞泵9",
+    "phase_note": "未给出"
+   },
+   {
+    "id": "B",
+    "input": "阀体804",
+    "path": [
+     "缓冲阀座814",
+     "滑动导杆801",
+     "阀芯813"
+    ],
+    "terminal": "阀芯813",
+    "phase_note": "未给出"
+   }
+  ]
+ },
+ "raw_len": 3335,
+ "ok": true
+}
